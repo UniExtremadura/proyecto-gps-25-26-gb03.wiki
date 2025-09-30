@@ -1,15 +1,27 @@
-# 1.- Definición de la empresa de desarrollo software
-La empresa JAMEC S.L. ha sido creada en el marco de la asignatura Gestión de Proyectos Software con el objetivo de desarrollar un proyecto práctico que permita aplicar de forma integrada los conocimientos adquiridos. Su actividad se centra en el diseño e implementación de soluciones software.
+# GB03 - Gestión de Proyectos Software (GPS)
 
-En este contexto, el proyecto consiste en la creación de una plataforma en línea para la distribución y reproducción de contenido musical, inspirada en servicios como Spotify o Bandcamp. La misión es desarrollar un sistema funcional y eficiente, aplicando metodologías de gestión de proyectos y fomentando el trabajo colaborativo.
+Bienvenido/a a la wiki del grupo **GB03** para la asignatura _Gestión de Proyectos Software_ (GPS). Aquí encontrarás la documentación y enlaces a las diferentes prácticas desarrolladas durante el curso.
 
-# 2.- Definición del equipo de trabajo
-El equipo está formado por estudiantes organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura permite simular el funcionamiento de un entorno profesional de desarrollo de software.
+---
 
-| Nombre      | Rol           | Funciones principales                                                                                   | Coste/hora (€) |
-|-------------|---------------|-------------------------------------------------------------------------------------------------------|----------------|
-| Eugenia     | Product Owner | Define y prioriza los requisitos, representa las necesidades del cliente y valida los resultados.     | €/h            |
-| César       | Scrum Master  | Coordina al equipo, facilita la metodología ágil y supervisa el progreso del proyecto.                | €/h            |
-| José María  | Tech Lead     | Diseña la arquitectura del sistema, guía las decisiones técnicas y supervisa la calidad del código.  | €/h            |
-| Miguel Ángel| DevOps / QA   | Gestiona la integración y despliegue continuo, ejecuta pruebas y garantiza la calidad del producto.   | €/h            |
-| Alberto     | Developer     | Implementa las funcionalidades, desarrolla el código y participa en pruebas y mantenimiento.          | €/h            |
+## Integrantes del Grupo
+
+- Eugenia Andújar Sánchez
+- Miguel Ángel Campón Iglesias
+- José María Gordillo Gragera
+- César Sánchez Montes
+- Alberto Simón Fernández de la Mela
+
+---
+
+## Menú de prácticas
+
+- [Práctica 1: Planificación y definición inicial](./Practica-1)
+- [Práctica 2: Análisis y diseño del sistema](./Practica-2)
+- [Práctica 3: Desarrollo e implementación](./Practica-3)
+- [Práctica 4: Pruebas y despliegue](./Practica-4)
+- [Práctica 5: Evaluación y cierre de proyecto](./Practica-5)
+
+---
+
+> Selecciona una práctica para consultar la documentación correspondiente.
