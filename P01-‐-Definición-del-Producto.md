@@ -1,0 +1,1 @@
+Aquí se especifica y desarrolla el producto, que se puede llamar igual que en PI "UnderSounds". Se explicaría funcionalidad básica, que está basado en Bandcamp. Los supuestos iniciales, métricas de éxito, ideas de negocio y los objetivos estratégicos.
