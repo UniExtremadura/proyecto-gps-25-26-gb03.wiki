@@ -1,8 +1,8 @@
 ## Acta de Reunión 1 octubre
 
-**Fecha:** [01/10/2025]  
-**Hora de inicio:** [15:30]  
-**Hora de finalización:** [17:30]  
+**Fecha:** 01/10/2025 
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
 
 **Asistentes:**  
@@ -75,6 +75,6 @@
 
 ## PRÓXIMA REUNIÓN
 
-**Fecha:** [08/10/2025]  
-**Hora:** [15:30]  
+**Fecha:** 08/10/2025
+**Hora:** 15:30 
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
