@@ -1,9 +1,9 @@
 ## Acta de Reunión 1 octubre
 
-**Fecha:** 01/10/2025
+**Fecha:** 01/10/2025  
 **Hora de inicio:** 15:30  
 **Hora de finalización:** 17:30  
-**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
 
 **Asistentes:**  
 - Eugenia Andújar Sánchez
@@ -73,8 +73,8 @@
 | Revisar y aprobar planificación general del proyecto                  | Todo el equipo   | 07/10/2025       | Pendiente  |
 
 
-## PRÓXIMA REUNIÓN
+## Próxima Reunión
 
-**Fecha:** 08/10/2025 
-**Hora:** 15:30 
-**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
+**Fecha:** 08/10/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
