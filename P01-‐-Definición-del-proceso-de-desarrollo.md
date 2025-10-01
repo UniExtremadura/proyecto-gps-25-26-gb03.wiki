@@ -2,16 +2,16 @@ El proyecto se llevará a cabo siguiendo el marco de trabajo Scrum, que ofrece l
 
 Las principales características del proceso son: 
 
-- Sprints de duración fija: cada ciclo incluirá planificación, desarrollo, revisión y retrospectiva. 
+- **Sprints de duración fija**: cada ciclo incluirá planificación, desarrollo, revisión y retrospectiva. 
 
-- Sprint Planning: reunión inicial para seleccionar y comprometerse con las historias de usuario a desarrollar. 
+- **Sprint Planning**: reunión inicial para seleccionar y comprometerse con las historias de usuario a desarrollar. 
 
-- Daily Meetings: encuentros breves diarios para revisar avances, compartir bloqueos y coordinar esfuerzos. 
+- **Daily Meetings**: encuentros breves diarios para revisar avances, compartir bloqueos y coordinar esfuerzos. 
 
-- Sprint Review: presentación del incremento funcional al Product Owner para validación y feedback. 
+- **Sprint Review**: presentación del incremento funcional al Product Owner para validación y feedback. 
 
-- Sprint Retrospective: análisis de mejoras en la forma de trabajo y acuerdos para el siguiente ciclo. 
+- **Sprint Retrospective**: análisis de mejoras en la forma de trabajo y acuerdos para el siguiente ciclo. 
 
-- Prácticas técnicas: uso de integración continua, revisiones de código y pruebas colaborativas para garantizar la calidad. 
+- **Prácticas técnicas**: uso de integración continua, revisiones de código y pruebas colaborativas para garantizar la calidad. 
 
 Este enfoque asegura un avance constante, transparente y adaptable, simulando el funcionamiento de un entorno profesional de desarrollo de software. 
