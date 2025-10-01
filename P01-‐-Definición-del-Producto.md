@@ -1,5 +1,7 @@
+# Introducción
 El producto a desarrollar será una plataforma web para la distribución y reproducción de música en línea, que funcionará como un prototipo académico inspirado en servicios como Spotify o Bandcamp. Su propósito es ofrecer a los usuarios una experiencia sencilla y atractiva, y a los artistas un espacio para compartir sus creaciones. 
 
+# Características
 Las características principales del sistema son: 
 
 - **Usuarios registrados**: podrán explorar el catálogo musical, reproducir canciones en streaming y crear listas de reproducción. 
