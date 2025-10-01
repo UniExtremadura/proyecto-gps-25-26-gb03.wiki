@@ -132,7 +132,9 @@ Su objetivo es asegurar que cada funcionalidad cumpla con los criterios de calid
 | **RF-19** Confirmación de compra | RNF-07 | FO-01 | Mensajes claros de éxito o error. |
 | **RF-20** Historial de compras | RNF-10 | FO-01 | Persistencia en base de datos de usuario. |
 
-### Granularidad de los requisitos
+---
+
+## Granularidad de los requisitos
 
 La especificación de requisitos de este proyecto se redacta con un nivel de granularidad que permite implementar, verificar y trazar cada funcionalidad de forma independiente, expresándola como historia de usuario con criterios de aceptación objetivos y medibles vinculados a condiciones de calidad y alcance definido.
 
