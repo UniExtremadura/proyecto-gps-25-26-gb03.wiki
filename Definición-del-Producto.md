@@ -1,3 +1,6 @@
+<img width="881" height="766" alt="Captura de pantalla 2025-09-30 195818" src="https://github.com/user-attachments/assets/ff76ea31-c34d-4f0c-b2d1-2c0e6c415376" />
+
+
 # Introducción
 El producto a desarrollar será una plataforma web para la distribución y reproducción de música en línea, que funcionará como un prototipo académico inspirado en servicios como Spotify o Bandcamp. Su propósito es ofrecer a los usuarios una experiencia sencilla y atractiva, y a los artistas un espacio para compartir sus creaciones. 
 
