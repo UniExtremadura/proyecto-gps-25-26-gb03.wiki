@@ -31,35 +31,35 @@
 ### 1. Cálculo del esfuerzo del equipo  
 **Discusión:** Se evaluaron las capacidades y disponibilidad de cada miembro del equipo para distribuir adecuadamente las tareas según su rol y coste/hora.  
 **Decisiones:**   
-**Responsables:** 
+**Responsables:** Alberto
 
 ---
 
 ### 2. Priorización de los requisitos  
 **Discusión:** Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.  
 **Decisiones:**  
-**Responsables:** 
+**Responsables:** César
 
 ---
 
 ### 3. Estimación de los requisitos  
-**Discusión:** Se utilizaron técnicas de estimación ágil (como Planning Poker) para asignar puntos de historia a cada requisito priorizado.  
+**Discusión:** Se utilizaron técnicas de estimación ágil para asignar puntos de historia a cada requisito priorizado.  
 **Decisiones:**  
-**Responsables:**
+**Responsables:** Miguel Ángel
 
 ---
 
 ### 4. Estimación del proyecto  
 **Discusión:** A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.  
 **Decisiones:** 
-**Responsables:** 
+**Responsables:** José María
 
 ---
 
 ### 5. Cálculo del coste del proyecto  
 **Discusión:** Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.  
 **Decisiones:**   
-**Responsables:** 
+**Responsables:** Eugenia
 
 ---
 
