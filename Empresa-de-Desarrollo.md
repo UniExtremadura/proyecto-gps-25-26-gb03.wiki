@@ -1,5 +1,7 @@
 # JAMEC S.L.
 
+![JAMEC Banner](https://github.com/user-attachments/assets/1dec3f27-9555-4fe8-9df0-72da45fb8ce0)
+
 ## Descripción
 **JAMEC S.L.** es una empresa ficticia creada como parte del desarrollo de un proyecto académico en la asignatura *Gestión de Proyectos Software*. Su propósito es servir como contexto organizativo para la aplicación de metodologías ágiles en un entorno de simulación profesional, permitiendo a los integrantes del equipo asumir roles reales en un proyecto de desarrollo.
 
