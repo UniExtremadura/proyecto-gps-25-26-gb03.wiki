@@ -19,5 +19,3 @@ Las características principales del sistema son:
 - **Diseño intuitivo**: interfaz clara y accesible, orientada a la usabilidad. 
 
 - **Escalabilidad**: arquitectura pensada para poder añadir nuevas funcionalidades en fases posteriores. 
-
-El resultado esperado es un prototipo funcional y documentado que represente un servicio realista de música en streaming, aplicando conocimientos técnicos, de gestión y de colaboración. 
