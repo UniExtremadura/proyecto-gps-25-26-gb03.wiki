@@ -17,11 +17,11 @@
 
 ## ORDEN DEL DÍA
 1.Cálculo del esfuerzo del equipo.
-2.Priorización de los requisitos.
-3.Estimación de los requisitos.
-4.Estimación del proyecto.
-5.Definición de la planificación, adaptada al proceso de desarrollo a seguir. 
-6.Cálculo del coste del proyecto. 
+- 2.Priorización de los requisitos.
+- 3.Estimación de los requisitos.
+- 4.Estimación del proyecto.
+- 5.Definición de la planificación, adaptada al proceso de desarrollo a seguir. 
+- 6.Cálculo del coste del proyecto. 
 
 ---
 
