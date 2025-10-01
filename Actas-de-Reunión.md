@@ -63,24 +63,20 @@
 
 ---
 
----
-
 ## ACUERDOS Y TAREAS PENDIENTES
 
-| Tarea | Responsable | Fecha límite | Estado |
-|-------|-------------|--------------|--------|
-|       |             |              |        |
-|       |             |              |        |
-|       |             |              |        |
+| Tarea                                                                 | Responsable     | Fecha límite   | Estado     |
+|-----------------------------------------------------------------------|------------------|------------------|------------|
+| Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 03/10/2025       | Pendiente  |
+| Finalizar la priorización del backlog inicial                         | César            | 03/10/2025       | Pendiente  |
+| Asignar puntos de historia a cada requisito priorizado                | Miguel Ángel     | 04/10/2025       | Pendiente  |
+| Calcular la duración estimada del proyecto en sprints                 | José María       | 05/10/2025       | Pendiente  |
+| Elaborar informe de coste total del proyecto                          | Eugenia          | 06/10/2025       | Pendiente  |
+| Revisar y aprobar planificación general del proyecto                  | Todo el equipo   | 07/10/2025       | Pendiente  |
 
----
 
 ## PRÓXIMA REUNIÓN
 
 **Fecha:** [08/10/2025]  
 **Hora:** [15:30]  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
-
-**Temas a tratar:**  
-- [Tema 1]  
-- [Tema 2]  
