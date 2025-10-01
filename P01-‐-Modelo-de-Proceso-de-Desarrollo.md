@@ -4,7 +4,7 @@ Un proceso de software define los pasos necesarios para transformar los requisit
 
  
 
-**2 Principales modelos de desarrollo**
+## **2 Principales modelos de desarrollo**
 
 Entre los modelos más representativos se encuentran: 
 
@@ -18,7 +18,7 @@ Entre los modelos más representativos se encuentran:
 
 **Proceso Unificado (UP):** iterativo, guiado por casos de uso y centrado en la arquitectura del sistema. 
 
-**3 Elección del modelo de desarrollo**
+## **3 Elección del modelo de desarrollo**
 
 Tras analizar los principales modelos de procesos de software, se ha decidido adoptar Scrum como marco de trabajo para el desarrollo del proyecto. 
 
