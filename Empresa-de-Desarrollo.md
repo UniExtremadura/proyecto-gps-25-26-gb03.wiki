@@ -1,1 +1,0 @@
-Aquí va la definición de la empresa JAMEC con logo y una explicación con detalles y datos inventados (razón social, ubicación, etc).
