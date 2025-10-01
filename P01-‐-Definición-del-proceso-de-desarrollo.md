@@ -15,5 +15,3 @@ Las principales características del proceso son:
 - **Sprint Retrospective**: análisis de mejoras en la forma de trabajo y acuerdos para el siguiente ciclo. 
 
 - **Prácticas técnicas**: uso de integración continua, revisiones de código y pruebas colaborativas para garantizar la calidad. 
-
-Este enfoque asegura un avance constante, transparente y adaptable, simulando el funcionamiento de un entorno profesional de desarrollo de software. 
