@@ -14,6 +14,12 @@ Bienvenido/a a la wiki del grupo **GB03** para la asignatura _Gestión de Proyec
 
 ---
 
+## Documentación del proyecto
+
+### P01 - Planificación del proyecto
+- [P01 - Definición de Empresa](./P01-Definicion-de-Empresa)
+- [P01 - Documentación de Requisitos](./P01-Documentacion-de-Requisitos)
+
 ## Menú de prácticas
 
 - [Práctica 1: Planificación y definición inicial](./Practica-1)
