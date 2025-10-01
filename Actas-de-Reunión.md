@@ -61,7 +61,7 @@
 
 ---
 
-## ACUERDOS Y TAREAS PENDIENTES
+## Acuerdos y Tareas pendientes
 
 | Tarea                                                                 | Responsable     | Fecha límite   | Estado     |
 |-----------------------------------------------------------------------|------------------|------------------|------------|
