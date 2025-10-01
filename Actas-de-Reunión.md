@@ -1,24 +1,27 @@
 ## Acta de Reunión 1 octubre
 # ACTA DE REUNIÓN
 
-**Fecha:** [DD/MM/AAAA]  
-**Hora de inicio:** [HH:MM]  
-**Hora de finalización:** [HH:MM]  
-**Lugar / Plataforma:** [Presencial / Virtual (indicar plataforma)]  
+**Fecha:** [01/10/2025]  
+**Hora de inicio:** [15:30]  
+**Hora de finalización:** [17:30]  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
 
 **Asistentes:**  
-- [Nombre 1]  
-- [Nombre 2]  
-- [Nombre 3]  
-- [Nombre 4]  
+- Eugenia Andújar Sánchez
+- Miguel Ángel Campón Iglesias
+- José María Gordillo Gragera
+- César Sánchez Montes
+- Alberto Simón Fernández de la Mela 
 
 ---
 
 ## ORDEN DEL DÍA
-1. [Tema 1]  
-2. [Tema 2]  
-3. [Tema 3]  
-4. [Otros asuntos]  
+1.Cálculo del esfuerzo del equipo.
+2.Priorización de los requisitos.
+3.Estimación de los requisitos.
+4.Estimación del proyecto.
+5.Definición de la planificación, adaptada al proceso de desarrollo a seguir. 
+6.Cálculo del coste del proyecto. 
 
 ---
 
@@ -56,9 +59,9 @@
 
 ## PRÓXIMA REUNIÓN
 
-**Fecha:** [DD/MM/AAAA]  
-**Hora:** [HH:MM]  
-**Lugar / Plataforma:** [Presencial / Virtual]  
+**Fecha:** [08/10/2025]  
+**Hora:** [15:30]  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]  
 
 **Temas a tratar:**  
 - [Tema 1]  
