@@ -11,13 +11,13 @@ La propuesta tiene una doble vertiente:
 
 Desde una perspectiva de negocio, **Ondra** se fundamenta en la creciente demanda de plataformas que integren **acceso inmediato a la música, personalización de la experiencia y cercanía con los creadores**. El prototipo busca demostrar cómo un enfoque basado en **arquitectura de microservicios** puede sostener un modelo **escalable, modular y orientado al usuario**, incluso en un contexto académico.  
 
-### Supuestos iniciales  
+# Supuestos iniciales  
 - **Ondra** funcionará en un entorno educativo y controlado, con un número limitado de usuarios y contenidos.  
 - La pasarela de pagos y otros servicios externos se implementarán de manera **simulada**.  
 - Las recomendaciones se basarán en **preferencias iniciales del usuario**, sin recurrir a algoritmos avanzados de aprendizaje automático.  
 - La infraestructura será dimensionada para soportar únicamente **fases de prueba y demostración**.  
 
-### Objetivos estratégicos  
+# Objetivos estratégicos  
 - **Accesibilidad**: garantizar una experiencia clara, intuitiva y multiplataforma.  
 - **Escalabilidad**: diseñar la arquitectura para admitir crecimiento futuro de usuarios, datos y funcionalidades.  
 - **Valor educativo**: servir como prototipo académico que aplique buenas prácticas de ingeniería de software.  
