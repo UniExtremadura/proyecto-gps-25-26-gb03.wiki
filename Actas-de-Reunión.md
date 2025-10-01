@@ -14,8 +14,6 @@
 
 ---
 
-# Reunión de Planificación – JAMEC S.L.
-
 ## Orden del Día
 
 1. Cálculo del esfuerzo del equipo.  
