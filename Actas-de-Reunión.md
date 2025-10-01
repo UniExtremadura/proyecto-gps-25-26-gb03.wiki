@@ -14,35 +14,54 @@
 
 ---
 
-## ORDEN DEL DÍA
-- Cálculo del esfuerzo del equipo.
-- Priorización de los requisitos.
-- Estimación de los requisitos.
-- Estimación del proyecto.
-- Definición de la planificación, adaptada al proceso de desarrollo a seguir. 
-- Cálculo del coste del proyecto. 
+# Reunión de Planificación – JAMEC S.L.
+
+## Orden del Día
+
+1. Cálculo del esfuerzo del equipo.  
+2. Priorización de los requisitos.  
+3. Estimación de los requisitos.  
+4. Estimación del proyecto.  
+5. Cálculo del coste del proyecto.  
 
 ---
 
-## DESARROLLO DE LA REUNIÓN
+## Desarrollo de la Reunión
 
-### 1. [Tema 1]
-- **Discusión:** [Resumen breve de lo discutido]  
-- **Decisiones:** [Conclusiones y acuerdos tomados]  
-- **Responsables:** [Nombre(s) del/los encargado(s)]  
+### 1. Cálculo del esfuerzo del equipo  
+**Discusión:** Se evaluaron las capacidades y disponibilidad de cada miembro del equipo para distribuir adecuadamente las tareas según su rol y coste/hora.  
+**Decisiones:**   
+**Responsables:** 
 
-### 2. [Tema 2]
-- **Discusión:** [Resumen breve de lo discutido]  
-- **Decisiones:** [Conclusiones y acuerdos tomados]  
-- **Responsables:** [Nombre(s) del/los encargado(s)]  
+---
 
-### 3. [Tema 3]
-- **Discusión:** [Resumen breve de lo discutido]  
-- **Decisiones:** [Conclusiones y acuerdos tomados]  
-- **Responsables:** [Nombre(s) del/los encargado(s)]  
+### 2. Priorización de los requisitos  
+**Discusión:** Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.  
+**Decisiones:**  
+**Responsables:** 
 
-### 4. Otros asuntos
-- [Cualquier otro punto tratado en la reunión]  
+---
+
+### 3. Estimación de los requisitos  
+**Discusión:** Se utilizaron técnicas de estimación ágil (como Planning Poker) para asignar puntos de historia a cada requisito priorizado.  
+**Decisiones:**  
+**Responsables:**
+
+---
+
+### 4. Estimación del proyecto  
+**Discusión:** A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.  
+**Decisiones:** 
+**Responsables:** 
+
+---
+
+### 5. Cálculo del coste del proyecto  
+**Discusión:** Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.  
+**Decisiones:**   
+**Responsables:** 
+
+---
 
 ---
 
