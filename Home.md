@@ -25,4 +25,4 @@ Aquí encontrarás desde la definición inicial del proyecto y la planificación
 
 
 ## Actas de reunión
- - [Acta 1/10/2025]
+ - [[Acta 1/10/2025]]
