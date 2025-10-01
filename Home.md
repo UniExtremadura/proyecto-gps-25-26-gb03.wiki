@@ -22,5 +22,6 @@ Aquí encontrarás desde la definición inicial del proyecto y la planificación
 - [Empresa de Desarrollo](./Empresa-de-Desarrollo)
 - [Equipo de Trabajo](./Equipo-de-Trabajo)
 - [Proceso de Desarrollo](./Proceso-de-Desarrollo)
+- [Definición de Producto](./Definición-de-Producto)
 - [Documentación de Requisitos](./Documentación-de-Requisitos)
 
