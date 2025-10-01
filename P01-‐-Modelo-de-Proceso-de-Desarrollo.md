@@ -16,7 +16,7 @@ Entre los modelos más representativos se encuentran:
 
 **Scrum:** marco de trabajo ágil que organiza el desarrollo en sprints, fomenta la autoorganización del equipo y garantiza entregas de valor en intervalos regulares. 
 
-Proceso Unificado (UP): iterativo, guiado por casos de uso y centrado en la arquitectura del sistema. 
+**Proceso Unificado (UP):** iterativo, guiado por casos de uso y centrado en la arquitectura del sistema. 
 
 **3 Elección del modelo de desarrollo**
 
