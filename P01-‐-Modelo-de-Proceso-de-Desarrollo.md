@@ -1,10 +1,10 @@
-**1 Contexto de los procesos de desarrollo **
+1 Contexto de los procesos de desarrollo
 
 Un proceso de software define los pasos necesarios para transformar los requisitos de un cliente en un sistema funcional. Aunque existen diferentes enfoques, todos incluyen actividades esenciales como la especificación, el diseño, la implementación, la validación y la evolución del producto. 
 
  
 
-**2 Principales modelos de desarrollo **
+2 Principales modelos de desarrollo
 
 Entre los modelos más representativos se encuentran: 
 
@@ -18,7 +18,7 @@ Scrum: marco de trabajo ágil que organiza el desarrollo en sprints, fomenta la 
 
 Proceso Unificado (UP): iterativo, guiado por casos de uso y centrado en la arquitectura del sistema. 
 
-**3 Elección del modelo de desarrollo **
+3 Elección del modelo de desarrollo
 
 Tras analizar los principales modelos de procesos de software, se ha decidido adoptar Scrum como marco de trabajo para el desarrollo del proyecto. 
 
