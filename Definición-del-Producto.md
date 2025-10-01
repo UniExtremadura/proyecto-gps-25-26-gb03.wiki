@@ -1,6 +1,5 @@
 ![Ondra Banner](https://github.com/user-attachments/assets/a834f2e5-c327-4a12-bb5a-31a76078866a)
 
-
 # Introducción
 El producto a desarrollar será una plataforma web para la distribución y reproducción de música en línea, que funcionará como un prototipo académico inspirado en servicios como Spotify o Bandcamp. Su propósito es ofrecer a los usuarios una experiencia sencilla y atractiva, y a los artistas un espacio para compartir sus creaciones. 
 
