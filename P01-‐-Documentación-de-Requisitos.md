@@ -136,10 +136,10 @@ Su objetivo es asegurar que cada funcionalidad cumpla con los criterios de calid
 
 La especificación de requisitos de este proyecto se redacta con un nivel de granularidad que permite implementar, verificar y trazar cada funcionalidad de forma independiente, expresándola como historia de usuario con criterios de aceptación objetivos y medibles vinculados a condiciones de calidad y alcance definido.
 
-En los requisitos funcionales (RF-01 a RF-20), cada historia describe una acción concreta de un rol y su resultado observable (p. ej., validación de correo único, vistas previas de 30 segundos, filtros de búsqueda, confirmación de compra), lo que facilita pruebas unitarias y de aceptación por requisito.
+- En los requisitos funcionales (RF-01 a RF-20), cada historia describe una acción concreta de un rol y su resultado observable (p. ej., validación de correo único, vistas previas de 30 segundos, filtros de búsqueda, confirmación de compra), lo que facilita pruebas unitarias y de aceptación por requisito.
 
-En los requisitos no funcionales, la granularidad se refleja en umbrales y atributos medibles (p. ej., respuesta ≤ 2 s, WCAG, compatibilidad de navegadores, contenedorización), posibilitando su verificación transversal y su asociación explícita con las historias afectadas.
+- En los requisitos no funcionales, la granularidad se refleja en umbrales y atributos medibles (p. ej., respuesta ≤ 2 s, WCAG, compatibilidad de navegadores, contenedorización), posibilitando su verificación transversal y su asociación explícita con las historias afectadas.
 
-En los requisitos fuera de alcance, la explicitación de exclusiones (p. ej., pasarelas reales, ML avanzado, CDN) acota el tamaño efectivo de las historias y evita sobredimensionar el alcance, manteniendo una granularidad manejable en el contexto académico.
+- En los requisitos fuera de alcance, la explicitación de exclusiones (p. ej., pasarelas reales, ML avanzado, CDN) acota el tamaño efectivo de las historias y evita sobredimensionar el alcance, manteniendo una granularidad manejable en el contexto académico.
 
 Esta granularidad queda reforzada por la matriz de trazabilidad, que relaciona cada RF con sus RNF y FO correspondientes, identificando dependencias, conflictos y cobertura de calidad, y asegurando consistencia y verificabilidad a lo largo del ciclo de vida del proyecto.
