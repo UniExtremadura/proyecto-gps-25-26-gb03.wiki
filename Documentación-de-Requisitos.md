@@ -1,5 +1,3 @@
-# Documentación de Requisitos
-
 ## Introducción
 
 La presente documentación recoge y organiza los requisitos del sistema a desarrollar.  
