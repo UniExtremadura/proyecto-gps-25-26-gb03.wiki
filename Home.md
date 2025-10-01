@@ -23,6 +23,3 @@ Aquí encontrarás desde la definición inicial del proyecto y la planificación
 - [P01 - Equipo de Trabajo](./P01-Equipo-de-Trabajo)
 - [P01 - Documentación de Requisitos](./P01%20-%20Documentaci%C3%B3n%20de%20Requisitos.md)
 
-
-## Actas de reunión
- - [[Acta 1/10/2025]]
