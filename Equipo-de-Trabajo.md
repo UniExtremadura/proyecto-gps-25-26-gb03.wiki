@@ -1,1 +1,0 @@
-Aquí va una presentación de cada miembro del equipo de trabajo, especificando nuestras fortalezas y debilidades, así como responsabilidades en este proyecto.
