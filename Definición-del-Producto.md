@@ -1,4 +1,4 @@
-<img width="881" height="766" alt="Captura de pantalla 2025-09-30 195818" src="https://github.com/user-attachments/assets/ff76ea31-c34d-4f0c-b2d1-2c0e6c415376" />
+![Ondra Banner](https://github.com/user-attachments/assets/a834f2e5-c327-4a12-bb5a-31a76078866a)
 
 
 # Introducción
