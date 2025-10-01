@@ -1,9 +1,7 @@
-#Introducción
+# Introducción
 El proyecto se llevará a cabo siguiendo el marco de trabajo Scrum, que ofrece la flexibilidad y organización necesarias en un entorno académico y colaborativo. Este proceso se basa en ciclos cortos de trabajo (sprints), con entregas incrementales que permiten validar avances de forma continua y adaptarse a posibles cambios.
 
---
-
-#Características
+# Características
 Las principales características del proceso son: 
 
 - **Sprints de duración fija**: cada ciclo incluirá planificación, desarrollo, revisión y retrospectiva. 
