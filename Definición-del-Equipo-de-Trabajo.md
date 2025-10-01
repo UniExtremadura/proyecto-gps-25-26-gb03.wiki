@@ -25,19 +25,19 @@ El equipo está formado por estudiantes organizados en distintos roles para cubr
 
 ## Checklist por Sprint
 
-- ✅ Revisión y planificación del sprint.  
-- ✅ Priorización del backlog por el Product Owner.  
-- ✅ Implementación de historias de usuario.  
-- ✅ Pruebas unitarias y de integración.  
-- ✅ Revisión del código.  
-- ✅ Retrospectiva para mejora continua.
+-  Revisión y planificación del sprint.  
+-  Priorización del backlog por el Product Owner.  
+-  Implementación de historias de usuario.  
+-  Pruebas unitarias y de integración.  
+-  Revisión del código.  
+-  Retrospectiva para mejora continua.
 
 ---
 
 ## Antipatrones a Evitar
 
-- ❌ Falta de comunicación entre roles.  
-- ❌ Saltarse las reuniones de seguimiento.  
-- ❌ No realizar testing suficiente.  
-- ❌ Ignorar el feedback del Product Owner o del cliente.  
-- ❌ No documentar decisiones técnicas importantes.
+-  Falta de comunicación entre roles.  
+-  Saltarse las reuniones de seguimiento.  
+-  No realizar testing suficiente.  
+-  Ignorar el feedback del Product Owner o del cliente.  
+-  No documentar decisiones técnicas importantes.
