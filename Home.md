@@ -19,7 +19,7 @@ Aquí encontrarás desde la definición inicial del proyecto y la planificación
 ## Documentación del proyecto
 
 ### P01 - Planificación del proyecto
-- [P01 - Empresa de Desarrollo](./P01%20-%20Empresa%20de%20Desarrollo)
+- [P01 - Empresa de Desarrollo](./Empresa-de-Desarrollo)
 - [P01 - Equipo de Trabajo](./P01-Equipo-de-Trabajo)
-- [P01 - Documentación de Requisitos](./P01%20-%20Documentaci%C3%B3n%20de%20Requisitos.md)
+- [P01 - Documentación de Requisitos](./Documentaci%C3%B3n%20de%20Requisitos.md)
 
