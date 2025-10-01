@@ -1,0 +1,1 @@
+Aquí se explica el por qué se ha decidido utilizar Scrum, la justificación basándose en las características de Scrum y consultando los apuntes de teoría donde se explica. Siempre adaptado al proyecto.
