@@ -1,3 +1,5 @@
+<img width="1584" height="396" alt="Banner Scrum" src="https://github.com/user-attachments/assets/ff4ba193-f9a0-42d9-afa9-fbfe3f7a8bf8" />
+
 ## Contexto
 Para el desarrollo de este proyecto académico, se ha adoptado **Scrum** como marco de trabajo ágil. Este enfoque permite organizar el trabajo en iteraciones cortas, fomentar la colaboración y garantizar entregas funcionales de forma constante.  
 
