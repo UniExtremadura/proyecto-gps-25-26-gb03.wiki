@@ -1,7 +1,9 @@
 ## Introducción
 
 Bienvenido/a a la wiki del grupo **GB03** para la asignatura _Gestión de Proyectos Software_ (GPS).  
+
 En este espacio se recopila toda la documentación generada durante el desarrollo del proyecto, organizada por fases y prácticas.  
+
 Aquí encontrarás desde la definición inicial del proyecto y la planificación, hasta el análisis, diseño, desarrollo, pruebas y evaluación final.  
 
 ---
