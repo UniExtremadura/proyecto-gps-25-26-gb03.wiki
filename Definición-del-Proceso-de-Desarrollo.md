@@ -7,6 +7,7 @@ Dado que el equipo está compuesto por estudiantes, se ha adaptado Scrum a nuest
 
 ## Organización del Equipo
 Siguiendo la metodología **Scrum**, el equipo de trabajo está organizado en roles claramente definidos y coordinados para cubrir todas las fases del proyecto.  
+
 Los miembros y sus funciones se detallan en el apartado [Roles y Miembros del Equipo](./Equipo-de-Trabajo), donde se describen sus roles, funciones principales y costes por hora.
 
 ## Estructura del Sprint
