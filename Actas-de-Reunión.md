@@ -14,7 +14,7 @@
 
 ---
 
-## Orden del Día
+### Orden del Día
 
 1. Cálculo del esfuerzo del equipo.  
 2. Priorización de los requisitos.  
@@ -24,44 +24,44 @@
 
 ---
 
-## Desarrollo de la Reunión
+### Desarrollo de la Reunión
 
-### 1. Cálculo del esfuerzo del equipo  
+1. Cálculo del esfuerzo del equipo  
 **Discusión:** Se evaluaron las capacidades y disponibilidad de cada miembro del equipo para distribuir adecuadamente las tareas según su rol y coste/hora.  
 **Decisiones:**   
 **Responsables:** Alberto
 
 ---
 
-### 2. Priorización de los requisitos  
+2. Priorización de los requisitos  
 **Discusión:** Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.  
 **Decisiones:**  
 **Responsables:** César
 
 ---
 
-### 3. Estimación de los requisitos  
+3. Estimación de los requisitos  
 **Discusión:** Se utilizaron técnicas de estimación ágil para asignar puntos de historia a cada requisito priorizado.  
 **Decisiones:**  
 **Responsables:** Miguel Ángel
 
 ---
 
-### 4. Estimación del proyecto  
+4. Estimación del proyecto  
 **Discusión:** A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.  
 **Decisiones:** 
 **Responsables:** José María
 
 ---
 
-### 5. Cálculo del coste del proyecto  
+5. Cálculo del coste del proyecto  
 **Discusión:** Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.  
 **Decisiones:**   
 **Responsables:** Eugenia
 
 ---
 
-## Acuerdos y Tareas pendientes
+### Acuerdos y Tareas pendientes
 
 | Tarea                                                                 | Responsable     | Fecha límite   | Estado     |
 |-----------------------------------------------------------------------|------------------|------------------|------------|
@@ -72,8 +72,9 @@
 | Elaborar informe de coste total del proyecto                          | Eugenia          | 06/10/2025       | Pendiente  |
 | Revisar y aprobar planificación general del proyecto                  | Todo el equipo   | 07/10/2025       | Pendiente  |
 
+---
 
-## Próxima Reunión
+### Próxima Reunión
 
 **Fecha:** 08/10/2025  
 **Hora:** 15:30  
