@@ -31,28 +31,20 @@
 **Decisiones:**   
 **Responsables:** Alberto
 
----
-
 2. Priorización de los requisitos  
 **Discusión:** Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.  
 **Decisiones:**  
 **Responsables:** César
-
----
 
 3. Estimación de los requisitos  
 **Discusión:** Se utilizaron técnicas de estimación ágil para asignar puntos de historia a cada requisito priorizado.  
 **Decisiones:**  
 **Responsables:** Miguel Ángel
 
----
-
 4. Estimación del proyecto  
 **Discusión:** A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.  
 **Decisiones:** 
 **Responsables:** José María
-
----
 
 5. Cálculo del coste del proyecto  
 **Discusión:** Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.  
