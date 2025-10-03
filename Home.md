@@ -4,17 +4,9 @@ Bienvenido/a a la wiki del grupo **GB03** para la asignatura _Gestión de Proyec
 
 En este espacio se recopila toda la documentación generada durante el desarrollo del proyecto, organizada por fases y prácticas.  
 
-Aquí encontrarás desde la definición inicial del proyecto y la planificación, hasta el análisis, diseño, desarrollo, pruebas y evaluación final.  
+El proyecto consiste en el desarrollo de una **plataforma de música en línea**, que permitirá a los usuarios subir contenido musical, compartir y reproducir canciones, y descubrir nuevos artistas.  
 
----
-
-## Integrantes del Grupo
-
-- Eugenia Andújar Sánchez
-- Miguel Ángel Campón Iglesias
-- José María Gordillo Gragera
-- César Sánchez Montes
-- Alberto Simón Fernández de la Mela
+A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, análisis, diseño, desarrollo, pruebas y evaluación final.
 
 ---
 
@@ -26,4 +18,3 @@ Aquí encontrarás desde la definición inicial del proyecto y la planificación
 - [Proceso de Desarrollo](./Proceso-de-Desarrollo)
 - [Definición de Producto](./Definición-de-Producto)
 - [Documentación de Requisitos](./Documentación-de-Requisitos)
-
