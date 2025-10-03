@@ -4,6 +4,7 @@
 ## Introducción
 
 Esta página recoge y organiza los requisitos del sistema a desarrollar.  
+
 Su propósito es definir de manera clara y estructurada:
 
 - Las **funcionalidades principales** que el sistema debe ofrecer.  
