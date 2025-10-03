@@ -18,5 +18,5 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 - [Team Charter](./Team-Charter)
 - [Identificación del Modelo del Proceso de Desarrollo](./Identificación-del-Modelo-del-Proceso-de-Desarrollo)
 - [Definición del Proceso de Desarrollo](./Definición-del-Proceso-de-Desarrollo)
-- [Definición de Producto](./Definición-de-Producto)
+- [Definición del Producto](./Definición-del-Producto)
 - [Documentación de Requisitos](./Documentación-de-Requisitos)
