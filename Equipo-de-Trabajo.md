@@ -1,6 +1,8 @@
-# Equipo de Trabajo – JAMEC S.L.
+## Sobre el equipo
 
-El equipo está formado por estudiantes organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura permite simular el funcionamiento de un entorno profesional de desarrollo de software.
+El equipo de trabajo está conformado por los profesionales de [JAMEC S.L.](./Empresa%20de%20Desarrollo), organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura busca simular el funcionamiento de un entorno profesional real de desarrollo de software, fomentando la colaboración, la comunicación y la aplicación práctica de metodologías ágiles.  
+
+Cada miembro desempeña un rol específico que contribuye al cumplimiento de los objetivos del proyecto, garantizando que todas las fases —desde la definición de requisitos hasta la entrega y validación del producto— estén cubiertas de manera eficaz.
 
 ## Roles y Miembros del Equipo
 
@@ -11,33 +13,3 @@ El equipo está formado por estudiantes organizados en distintos roles para cubr
 | **José María**  | Tech Lead      | Diseña la arquitectura del sistema, guía las decisiones técnicas y supervisa la calidad del código. | 50 €/h         |
 | **Miguel Ángel**| DevOps / QA    | Gestiona la integración y despliegue continuo, ejecuta pruebas y garantiza la calidad del producto. | 38 €/h         |
 | **Alberto**     | Developer      | Implementa las funcionalidades, desarrolla el código y participa en pruebas y mantenimiento. | 35 €/h         |
-
----
-
-## Responsabilidades Principales del Equipo
-
-- Asegurar el cumplimiento de los objetivos de cada sprint.  
-- Coordinar entregas parciales del producto según la planificación.  
-- Mantener una comunicación clara y constante entre los roles.  
-- Cumplir con estándares de calidad y buenas prácticas de desarrollo.
-
----
-
-## Checklist por Sprint
-
--  Revisión y planificación del sprint.  
--  Priorización del backlog por el Product Owner.  
--  Implementación de historias de usuario.  
--  Pruebas unitarias y de integración.  
--  Revisión del código.  
--  Retrospectiva para mejora continua.
-
----
-
-## Antipatrones a Evitar
-
--  Falta de comunicación entre roles.  
--  Saltarse las reuniones de seguimiento.  
--  No realizar testing suficiente.  
--  Ignorar el feedback del Product Owner o del cliente.  
--  No documentar decisiones técnicas importantes.
