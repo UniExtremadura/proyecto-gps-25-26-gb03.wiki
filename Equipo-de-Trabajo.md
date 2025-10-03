@@ -4,6 +4,8 @@ El equipo de trabajo está conformado por los profesionales de [JAMEC S.L.](./Em
 
 Cada miembro desempeña un rol específico que contribuye al cumplimiento de los objetivos del proyecto, garantizando que todas las fases —desde la definición de requisitos hasta la entrega y validación del producto— estén cubiertas de manera eficaz.
 
+---
+
 ## Roles e Integrantes
 
 | Nombre         | Rol            | Funciones principales                                                                 | Coste/hora (€) |
