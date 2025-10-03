@@ -1,6 +1,8 @@
 
 <img width="1216" height="450" alt="Banner Req (3)" src="https://github.com/user-attachments/assets/d3edaef1-c621-45e1-b643-b5fde35b031d" />
 
+## Introducción
+
 Esta página recoge y organiza los requisitos del sistema a desarrollar.  
 
 Su propósito es definir de manera clara y estructurada:
