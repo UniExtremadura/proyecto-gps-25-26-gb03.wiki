@@ -5,10 +5,14 @@ Para el desarrollo de este proyecto académico, se ha adoptado **Scrum** como ma
 
 Dado que el equipo está compuesto por estudiantes, se ha adaptado Scrum a nuestro horario y disponibilidad, manteniendo sus principios y buenas prácticas.
 
+---
+
 ## Organización del Equipo
 Siguiendo la metodología **Scrum**, el equipo de trabajo está organizado en roles claramente definidos y coordinados para cubrir todas las fases del proyecto.  
 
 Los miembros y sus funciones se detallan en el apartado [Roles y Miembros del Equipo](./Equipo-de-Trabajo), donde se describen sus roles, funciones principales y costes por hora.
+
+---
 
 ## Estructura del Sprint
 - **Duración:** 1 semana (adaptable según necesidades del equipo).  
@@ -18,11 +22,15 @@ Los miembros y sus funciones se detallan en el apartado [Roles y Miembros del Eq
   2. Qué planea hacer hasta la próxima reunión.  
   3. Qué impedimentos tiene.  
 
+---
+
 ## Actividades Principales
 - **Planificación del Sprint:** Selección de historias de usuario y tareas a abordar en la semana.  
 - **Ejecución del Sprint:** Desarrollo de funcionalidades, pruebas unitarias y revisión de avances.  
 - **Sprint Review:** Reunión al final del sprint para inspeccionar los resultados y recibir feedback del equipo y stakeholders.  
 - **Sprint Retrospective:** Reunión posterior a la revisión del sprint, antes del siguiente sprint, donde el equipo reflexiona sobre el proceso de trabajo y propone mejoras.  
+
+---
 
 ## Adaptaciones para estudiantes
 - Las reuniones y revisiones se concentran en una sesión semanal más larga (1h30), combinando planificación, seguimiento y resolución de impedimentos.  
