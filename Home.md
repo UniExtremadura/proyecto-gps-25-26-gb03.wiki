@@ -15,6 +15,7 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 ### P01 - Planificación del proyecto
 - [Empresa de Desarrollo](./Empresa-de-Desarrollo)
 - [Equipo de Trabajo](./Equipo-de-Trabajo)
+- [Team Charter](./Team-Charter)
 - [Identificación del Modelo del Proceso de Desarrollo](./Identificación-del-Modelo-del-Proceso-de-Desarrollo)
 - [Definición del Proceso de Desarrollo](./Definición-del-Proceso-de-Desarrollo)
 - [Definición de Producto](./Definición-de-Producto)
