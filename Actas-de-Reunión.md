@@ -1,4 +1,4 @@
-## Acta de Reunión 1 octubre
+## Acta de Reunión 1 Octubre
 
 **Fecha:** 01/10/2025  
 **Hora de inicio:** 15:30  
