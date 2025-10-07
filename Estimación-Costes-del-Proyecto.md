@@ -1,5 +1,3 @@
-## Estimación de Costes del Proyecto Ondra
-
 El cálculo de costes del proyecto **Ondra** se ha realizado en base al esfuerzo estimado del equipo de trabajo, considerando la composición estable de los distintos roles, su dedicación semanal efectiva al proyecto y el número total de sprints planificados.
 
 En nuestro caso, el proyecto contempla **6 sprints semanales**. Para cada rol se ha determinado la **capacidad efectiva semanal** (horas realmente dedicadas al proyecto), teniendo en cuenta el tiempo invertido en desarrollo, actividades de gestión y reuniones. Posteriormente, se ha multiplicado dicha capacidad por el número total de sprints para obtener el **total de horas** que cada perfil aportará durante el ciclo de desarrollo. A partir de estas horas totales y del coste por hora asociado a cada rol, se ha calculado el **coste global del proyecto**.
