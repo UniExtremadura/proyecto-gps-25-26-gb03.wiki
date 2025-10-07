@@ -23,4 +23,4 @@ Con el fin de garantizar una estimación más realista y cubrir posibles imprevi
 
 ### Conclusión
 
-Este cálculo proporciona una estimación del coste total del proyecto **Ondra**, teniendo en cuenta el esfuerzo efectivo de cada rol durante el desarrollo, el número de sprints planificados y un margen de contingencia adecuado. Esta estimación facilita la **planificación financiera** y asegura la **viabilidad del proyecto** dentro de los recursos disponibles.
+Este cálculo proporciona una aproximación del coste total del proyecto **Ondra**, teniendo en cuenta el esfuerzo efectivo de cada rol durante el desarrollo, el número de sprints planificados y un margen de contingencia adecuado. Esta estimación facilita la **planificación financiera** y asegura la **viabilidad del proyecto** dentro de los recursos disponibles.
