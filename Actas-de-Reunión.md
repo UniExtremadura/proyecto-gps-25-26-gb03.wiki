@@ -1,4 +1,4 @@
-## Acta de Reunión 1 Octubre
+# Acta de Reunión 1 Octubre
 
 **Fecha:** 01/10/2025  
 **Hora de inicio:** 15:30  
@@ -76,3 +76,20 @@
 **Fecha:** 08/10/2025  
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+
+# Acta de Reunión 8 Octubre
+
+**Fecha:** 08/10/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+**Asistentes:**  
+- Eugenia Andújar Sánchez
+- Miguel Ángel Campón Iglesias
+- José María Gordillo Gragera
+- César Sánchez Montes
+- Alberto Simón Fernández de la Mela 
+
+---
