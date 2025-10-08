@@ -151,8 +151,23 @@ La especificación de requisitos de este proyecto se redacta con un nivel de gra
 Esta granularidad queda reforzada por la matriz de trazabilidad, que relaciona cada RF con sus RNF y FO correspondientes, identificando dependencias, conflictos y cobertura de calidad, y asegurando consistencia y verificabilidad a lo largo del ciclo de vida del proyecto.
 
 ## Priorización de Requisitos
+La priorización de requisitos es un proceso fundamental que permite al equipo de desarrollo establecer un orden lógico de implementación, maximizando el valor entregado en cada iteración y garantizando que las funcionalidades más críticas se desarrollen en primer lugar.
 
-### Requisitos Funcionales
+Para el proyecto ONDRA se ha adoptado el método MoSCoW, adaptado a una escala numérica de 0 a 10, que facilita la toma de decisiones y la planificación de sprints. Esta metodología clasifica los requisitos en cuatro categorías principales:
+
+- **Must have (Imprescindible) - Prioridad 8-10**: Requisitos esenciales sin los cuales el sistema no puede funcionar o carece de valor. Su ausencia impide el cumplimiento de los objetivos mínimos del proyecto.
+
+- **Should have (Importante) - Prioridad 5-7**: Requisitos importantes que aportan valor significativo al usuario, pero cuya ausencia temporal no impide el funcionamiento básico del sistema.
+
+- **Could have (Valor añadido) - Prioridad 2-4**: Requisitos deseables que mejoran la experiencia de usuario o añaden funcionalidades complementarias, pero no son críticos para el éxito del proyecto.
+
+- **Won't have (Descartados) - Prioridad 0-1**: Requisitos que se han identificado pero que no se implementarán en esta fase del proyecto.
+
+Para asignar la prioridad a cada requisito se han considerado los siguientes criterios:
+
+- **Requisitos funcionales**: dependencias técnicas entre requisitos, valor aportado al usuario final, riesgo técnico e impacto arquitectónico, y distinción entre requisitos estructurales (mayor prioridad) y no estructurales.
+- **Requisitos no funcionales**: impacto transversal en el sistema, aspectos críticos de seguridad y cumplimiento normativo, y requisitos esenciales para la viabilidad del desarrollo.
+### Prioridad en Requisitos Funcionales
 
 Código | Descripción | Tipo | Prioridad | Justificación
 -- | -- | -- | -- | --
@@ -176,3 +191,20 @@ RF-17 | Estadísticas para músicos | No estructural | 5 | Importante para músi
 RF-18 | Compra simulada | No estructural | 7 | Importante para validar el modelo de monetización académico, aunque sea simulado.
 RF-19 | Confirmación de compra | No estructural | 6 | Necesario para completar el flujo de RF-18 y proporcionar feedback al usuario.
 RF-20 | Historial de compras | No estructural | 4 | Complemento de RF-18 y RF-19, mejora trazabilidad pero no es crítico.
+
+
+### Prioridad en Requisitos NO funcionales
+
+
+| Código | Descripción | Tipo | Prioridad | Justificación |
+|--------|-------------|------|-----------|---------------|
+| RNF-01 | Arquitectura basada en microservicios | Estructural | 10 | Decisión arquitectónica fundamental que define todo el desarrollo. Impacta en escalabilidad y modularidad. |
+| RNF-02 | Cifrado de contraseñas y tokens | Estructural | 10 | Requisito crítico de seguridad. Obligatorio para proteger datos sensibles de usuarios. |
+| RNF-03 | Tiempo de respuesta ≤ 2 segundos | No estructural | 7 | Importante para experiencia de usuario, pero puede optimizarse progresivamente. |
+| RNF-04 | Disponibilidad del 95% | No estructural | 6 | Importante para pruebas, pero el contexto académico permite cierta flexibilidad. |
+| RNF-05 | Compatibilidad con navegadores modernos | Estructural | 8 | Esencial para garantizar accesibilidad del sistema a los usuarios objetivo. |
+| RNF-06 | Escalabilidad para decenas de usuarios | Estructural | 7 | Necesario para las pruebas académicas. Define límites técnicos del prototipo. |
+| RNF-07 | Cumplimiento de estándares WCAG | No estructural | 5 | Importante para accesibilidad e inclusión, pero puede implementarse incrementalmente. |
+| RNF-08 | Portabilidad mediante Docker | Estructural | 9 | Fundamental para despliegue y trabajo colaborativo del equipo. Facilita reproducibilidad. |
+| RNF-09 | Recuperación ante fallos | Estructural | 7 | Importante para robustez del sistema. Mejora experiencia de usuario ante errores. |
+| RNF-10 | Código documentado y estandarizado | Estructural | 8 | Esencial para trabajo colaborativo y mantenibilidad del proyecto académico. |
