@@ -117,9 +117,9 @@
 
 | Tarea                                                                 | Responsable     | Fecha límite   | Estado     |
 |-----------------------------------------------------------------------|------------------|------------------|------------|
-| Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 08/10/2025       | Pendiente  |
+| Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 08/10/2025       | Completado |
 | Finalizar la priorización del backlog inicial                         | Miguel Ángel     | 08/10/2025       | Completado |
-| Asignar puntos de historia a cada requisito priorizado                | César            | 08/10/2025       | Pendiente  |
+| Asignar puntos de historia a cada requisito priorizado                | César            | 08/10/2025       | Completado |
 | Calcular la duración estimada del proyecto en sprints                 | José María       | 09/10/2025       | Pendiente  |
 | Elaborar informe de coste total del proyecto                          | Eugenia          | 09/10/2025       | Pendiente  |
 | Revisar y aprobar planificación general del proyecto                  | Todo el equipo   | 09/10/2025       | Completado |
