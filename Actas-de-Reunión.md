@@ -129,6 +129,6 @@
 
 ### Próxima Reunión
 
-**Fecha:** 14/10/2025  
+**Fecha:** 15/10/2025  
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
