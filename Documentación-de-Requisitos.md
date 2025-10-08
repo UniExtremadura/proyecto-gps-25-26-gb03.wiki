@@ -1,4 +1,3 @@
-
 <img width="1216" height="450" alt="Banner Req (3)" src="https://github.com/user-attachments/assets/d3edaef1-c621-45e1-b643-b5fde35b031d" />
 
 ## Introducción
@@ -113,8 +112,11 @@ Los requisitos se expresan de forma granular y verificable, en forma de historia
 La matriz de trazabilidad permite visualizar de manera clara las relaciones entre los **Requisitos Funcionales (RF)**, los **Requisitos No Funcionales (RNF)** y los **Requisitos Fuera de Alcance (FO)**.  
 Su objetivo es asegurar que cada funcionalidad cumpla con los criterios de calidad establecidos y que se identifiquen dependencias o limitaciones del sistema. 
 
+<div align="center">
+<br>
+
 | Requisito Funcional | Relacionado con RNF | Relacionado con FO | Comentario |
-|---------------------|-------------------|-----------------|-------------|
+|:--------------------|:-------------------:|:------------------:|:-----------|
 | **RF-01** Registro de usuario | RNF-02, RNF-03 | - | Requiere validación de correo y almacenamiento seguro. |
 | **RF-02** Inicio de sesión | RNF-02, RNF-04 | - | Depende de RF-01. Autenticación cifrada con token. |
 | **RF-03** Cierre de sesión | RNF-02 | - | Relacionado con manejo de tokens. |
@@ -136,6 +138,8 @@ Su objetivo es asegurar que cada funcionalidad cumpla con los criterios de calid
 | **RF-19** Confirmación de compra | RNF-07 | FO-01 | Mensajes claros de éxito o error. |
 | **RF-20** Historial de compras | RNF-10 | FO-01 | Persistencia en base de datos de usuario. |
 
+</div>
+
 ---
 
 ## Granularidad de los requisitos
@@ -153,6 +157,7 @@ Esta granularidad queda reforzada por la matriz de trazabilidad, que relaciona c
 ---
 
 ## Priorización de Requisitos
+
 La priorización de requisitos es un proceso fundamental que permite al equipo de desarrollo establecer un orden lógico de implementación, maximizando el valor entregado en cada iteración y garantizando que las funcionalidades más críticas se desarrollen en primer lugar.
 
 Para el proyecto ONDRA se ha adoptado el método MoSCoW, adaptado a una escala numérica de 0 a 10, que facilita la toma de decisiones y la planificación de sprints. Esta metodología clasifica los requisitos en cuatro categorías principales:
@@ -169,44 +174,136 @@ Para asignar la prioridad a cada requisito se han considerado los siguientes cri
 
 - **Requisitos funcionales**: dependencias técnicas entre requisitos, valor aportado al usuario final, riesgo técnico e impacto arquitectónico, y distinción entre requisitos estructurales (mayor prioridad) y no estructurales.
 - **Requisitos no funcionales**: impacto transversal en el sistema, aspectos críticos de seguridad y cumplimiento normativo, y requisitos esenciales para la viabilidad del desarrollo.
+
+--- 
+
 ### Prioridad en Requisitos Funcionales
 
-Código | Descripción | Tipo | Prioridad | Justificación
--- | -- | -- | -- | --
-RF-01 | Registro de usuario | Estructural | 10 | Requisito fundamental que habilita todas las funcionalidades de usuario registrado. Sin registro no existe acceso al sistema.
-RF-02 | Inicio de sesión | Estructural | 10 | Imprescindible para autenticar usuarios y gestionar sesiones. Depende de RF-01 y es base para todas las operaciones autenticadas.
-RF-03 | Cierre de sesión | Estructural | 8 | Esencial para la seguridad del sistema y protección de cuentas de usuario. Completa el ciclo de autenticación.
-RF-04 | Edición de perfil de usuario | No estructural | 5 | Importante para la experiencia de usuario, permite personalización, pero no bloquea funcionalidades core.
-RF-05 | Perfil artístico de músico | Estructural | 9 | Critical para el modelo de negocio. Diferencia entre usuarios y músicos. Base para la publicación de contenido.
-RF-06 | Subida de canciones | Estructural | 10 | Funcionalidad core del sistema. Sin contenido musical la plataforma pierde su propósito principal.
-RF-07 | Organización en álbumes | No estructural | 6 | Importante para la estructura del catálogo, pero las canciones pueden existir sin álbumes inicialmente.
-RF-08 | Edición/eliminación de contenido | Estructural | 7 | Necesario para la gestión del catálogo por parte de músicos. Importante para mantener contenido actualizado.
-RF-09 | Búsqueda de música | Estructural | 9 | Funcionalidad esencial para la navegación y descubrimiento de contenido. Sin búsqueda, el catálogo es inaccesible.
-RF-10 | Vista previa para invitados | No estructural | 4 | Valor añadido para captación de usuarios, pero no crítico para el funcionamiento del sistema.
-RF-11 | Reproducción completa | Estructural | 10 | Funcionalidad core. Es el propósito principal de la plataforma desde la perspectiva del usuario.
-RF-12 | Lista de favoritos | No estructural | 5 | Mejora la experiencia de usuario y fomenta el engagement, pero no es crítico inicialmente.
-RF-13 | Valoración de canciones | No estructural | 4 | Aporta valor a la comunidad y ayuda al descubrimiento, pero es funcionalidad complementaria.
-RF-14 | Comentarios | No estructural | 3 | Fomenta interacción social, pero no es esencial para las funciones principales de la plataforma.
-RF-15 | Recomendaciones musicales | No estructural | 6 | Importante para mejorar la experiencia y el descubrimiento, diferenciador competitivo moderado.
-RF-16 | Historial de recomendaciones | No estructural | 3 | Complemento de RF-15, aporta valor añadido pero no es prioritario.
-RF-17 | Estadísticas para músicos | No estructural | 5 | Importante para músicos, aporta valor al modelo de negocio, pero no bloquea funcionalidades básicas.
-RF-18 | Compra simulada | No estructural | 7 | Importante para validar el modelo de monetización académico, aunque sea simulado.
-RF-19 | Confirmación de compra | No estructural | 6 | Necesario para completar el flujo de RF-18 y proporcionar feedback al usuario.
-RF-20 | Historial de compras | No estructural | 4 | Complemento de RF-18 y RF-19, mejora trazabilidad pero no es crítico.
-
-
-### Prioridad en Requisitos NO funcionales
-
+<div align="center">
 
 | Código | Descripción | Tipo | Prioridad | Justificación |
-|--------|-------------|------|-----------|---------------|
-| RNF-01 | Arquitectura basada en microservicios | Estructural | 10 | Decisión arquitectónica fundamental que define todo el desarrollo. Impacta en escalabilidad y modularidad. |
-| RNF-02 | Cifrado de contraseñas y tokens | Estructural | 10 | Requisito crítico de seguridad. Obligatorio para proteger datos sensibles de usuarios. |
-| RNF-03 | Tiempo de respuesta ≤ 2 segundos | No estructural | 7 | Importante para experiencia de usuario, pero puede optimizarse progresivamente. |
-| RNF-04 | Disponibilidad del 95% | No estructural | 6 | Importante para pruebas, pero el contexto académico permite cierta flexibilidad. |
-| RNF-05 | Compatibilidad con navegadores modernos | Estructural | 8 | Esencial para garantizar accesibilidad del sistema a los usuarios objetivo. |
-| RNF-06 | Escalabilidad para decenas de usuarios | Estructural | 7 | Necesario para las pruebas académicas. Define límites técnicos del prototipo. |
-| RNF-07 | Cumplimiento de estándares WCAG | No estructural | 5 | Importante para accesibilidad e inclusión, pero puede implementarse incrementalmente. |
-| RNF-08 | Portabilidad mediante Docker | Estructural | 9 | Fundamental para despliegue y trabajo colaborativo del equipo. Facilita reproducibilidad. |
-| RNF-09 | Recuperación ante fallos | Estructural | 7 | Importante para robustez del sistema. Mejora experiencia de usuario ante errores. |
-| RNF-10 | Código documentado y estandarizado | Estructural | 8 | Esencial para trabajo colaborativo y mantenibilidad del proyecto académico. |
+|:------:|:------------|:----:|:---------:|:--------------|
+| **RF-01** | Registro de usuario | Estructural | **10** | Requisito fundamental que habilita todas las funcionalidades de usuario registrado. Sin registro no existe acceso al sistema. |
+| **RF-02** | Inicio de sesión | Estructural | **10** | Imprescindible para autenticar usuarios y gestionar sesiones. Depende de RF-01 y es base para todas las operaciones autenticadas. |
+| **RF-03** | Cierre de sesión | Estructural | **8** | Esencial para la seguridad del sistema y protección de cuentas de usuario. Completa el ciclo de autenticación. |
+| **RF-04** | Edición de perfil de usuario | No estructural | **5** | Importante para la experiencia de usuario, permite personalización, pero no bloquea funcionalidades core. |
+| **RF-05** | Perfil artístico de músico | Estructural | **9** | Critical para el modelo de negocio. Diferencia entre usuarios y músicos. Base para la publicación de contenido. |
+| **RF-06** | Subida de canciones | Estructural | **10** | Funcionalidad core del sistema. Sin contenido musical la plataforma pierde su propósito principal. |
+| **RF-07** | Organización en álbumes | No estructural | **6** | Importante para la estructura del catálogo, pero las canciones pueden existir sin álbumes inicialmente. |
+| **RF-08** | Edición/eliminación de contenido | Estructural | **7** | Necesario para la gestión del catálogo por parte de músicos. Importante para mantener contenido actualizado. |
+| **RF-09** | Búsqueda de música | Estructural | **9** | Funcionalidad esencial para la navegación y descubrimiento de contenido. Sin búsqueda, el catálogo es inaccesible. |
+| **RF-10** | Vista previa para invitados | No estructural | **4** | Valor añadido para captación de usuarios, pero no crítico para el funcionamiento del sistema. |
+| **RF-11** | Reproducción completa | Estructural | **10** | Funcionalidad core. Es el propósito principal de la plataforma desde la perspectiva del usuario. |
+| **RF-12** | Lista de favoritos | No estructural | **5** | Mejora la experiencia de usuario y fomenta el engagement, pero no es crítico inicialmente. |
+| **RF-13** | Valoración de canciones | No estructural | **4** | Aporta valor a la comunidad y ayuda al descubrimiento, pero es funcionalidad complementaria. |
+| **RF-14** | Comentarios | No estructural | **3** | Fomenta interacción social, pero no es esencial para las funciones principales de la plataforma. |
+| **RF-15** | Recomendaciones musicales | No estructural | **6** | Importante para mejorar la experiencia y el descubrimiento, diferenciador competitivo moderado. |
+| **RF-16** | Historial de recomendaciones | No estructural | **3** | Complemento de RF-15, aporta valor añadido pero no es prioritario. |
+| **RF-17** | Estadísticas para músicos | No estructural | **5** | Importante para músicos, aporta valor al modelo de negocio, pero no bloquea funcionalidades básicas. |
+| **RF-18** | Compra simulada | No estructural | **7** | Importante para validar el modelo de monetización académico, aunque sea simulado. |
+| **RF-19** | Confirmación de compra | No estructural | **6** | Necesario para completar el flujo de RF-18 y proporcionar feedback al usuario. |
+| **RF-20** | Historial de compras | No estructural | **4** | Complemento de RF-18 y RF-19, mejora trazabilidad pero no es crítico. |
+
+</div>
+
+---
+
+### Prioridad en Requisitos No Funcionales
+
+<div align="center">
+
+| Código | Descripción | Tipo | Prioridad | Justificación |
+|:------:|:------------|:----:|:---------:|:--------------|
+| **RNF&#8209;01** | Arquitectura basada en microservicios | Estructural | **10** | Define la estructura del sistema. Afecta escalabilidad y modularidad global. |
+| **RNF&#8209;02** | Cifrado de contraseñas y tokens | Estructural | **10** | Requisito crítico de seguridad. Protege los datos sensibles de los usuarios. |
+| **RNF&#8209;03** | Tiempo de respuesta ≤ 2 s | No estructural | **7** | Mejora la experiencia de usuario, pero puede optimizarse progresivamente. |
+| **RNF&#8209;04** | Disponibilidad del 95 % | No estructural | **6** | Importante para pruebas; en contexto académico se permite cierta flexibilidad. |
+| **RNF&#8209;05** | Compatibilidad con navegadores modernos | Estructural | **8** | Garantiza acceso desde Chrome, Firefox y Edge. Esencial para la accesibilidad. |
+| **RNF&#8209;06** | Escalabilidad para decenas de usuarios | Estructural | **7** | Asegura el rendimiento en entorno académico. Define límites técnicos del prototipo. |
+| **RNF&#8209;07** | Cumplimiento de estándares WCAG | No estructural | **5** | Mejora la accesibilidad e inclusión. Puede implementarse de forma incremental. |
+| **RNF&#8209;08** | Portabilidad mediante Docker | Estructural | **9** | Facilita despliegue, colaboración y reproducibilidad del entorno de trabajo. |
+| **RNF&#8209;09** | Recuperación ante fallos | Estructural | **7** | Aumenta la robustez del sistema. Permite manejo controlado de errores. |
+| **RNF&#8209;10** | Código documentado y estandarizado | Estructural | **8** | Garantiza mantenibilidad y colaboración entre los miembros del equipo. |
+
+</div>
+
+---
+
+## Estimación de los requisitos
+
+La estimación del esfuerzo de desarrollo del sistema se ha realizado mediante el uso de **puntos de historia (Story Points)**, una métrica relativa que permite medir la complejidad y el esfuerzo técnico de cada requisito.  
+
+En el contexto académico del proyecto ONDRA, se ha adoptado la equivalencia de **1 punto de historia = 1 hora de trabajo efectivo**, incluyendo análisis, desarrollo, pruebas y documentación.  
+
+Dado que el equipo está formado por **4 personas**, el esfuerzo total estimado de **152 horas** se distribuye en unas **38 horas por integrante**, lo que corresponde aproximadamente a **3 semanas de trabajo conjunto a tiempo parcial**.
+
+---
+
+### Estimación de requisitos funcionales
+
+<div align="center">
+
+| Código | Descripción breve | Puntos de historia | Horas estimadas | Justificación breve |
+|:------:|:------------------|:------------------:|:---------------:|:--------------------|
+| **RF-01** | Registro de usuario | 5 | 5 h | Validación y persistencia de datos. |
+| **RF-02** | Inicio de sesión | 5 | 5 h | Autenticación y gestión de tokens. |
+| **RF-03** | Cierre de sesión | 2 | 2 h | Expiración del token y actualización de estado. |
+| **RF-04** | Edición de perfil de usuario | 3 | 3 h | CRUD básico y actualización de interfaz. |
+| **RF-05** | Perfil artístico de músico | 5 | 5 h | Información pública del artista. |
+| **RF-06** | Subida de canciones | 8 | 8 h | Gestión de archivos y validaciones. |
+| **RF-07** | Organización en álbumes | 5 | 5 h | Asociación de canciones a álbumes. |
+| **RF-08** | Edición/eliminación de contenido | 3 | 3 h | Control de permisos y actualización. |
+| **RF-09** | Búsqueda de música | 8 | 8 h | Filtros, paginación y optimización. |
+| **RF-10** | Vista previa de canciones | 3 | 3 h | Reproductor limitado a 30 segundos. |
+| **RF-11** | Reproducción completa | 8 | 8 h | Reproductor funcional con controles básicos. |
+| **RF-12** | Lista de favoritos | 3 | 3 h | Persistencia de canciones favoritas. |
+| **RF-13** | Valoración de canciones | 3 | 3 h | Sistema de puntuación y promedio visible. |
+| **RF-14** | Comentarios | 5 | 5 h | CRUD con autoría y fecha. |
+| **RF-15** | Recomendaciones musicales | 8 | 8 h | Generación basada en géneros elegidos. |
+| **RF-16** | Historial de recomendaciones | 3 | 3 h | Almacenamiento de sugerencias previas. |
+| **RF-17** | Estadísticas para músicos | 5 | 5 h | Cálculo y visualización de métricas. |
+| **RF-18** | Compra simulada | 5 | 5 h | Simulación de pago y validación. |
+| **RF-19** | Confirmación de compra | 2 | 2 h | Mensajes de resultado de transacción. |
+| **RF-20** | Historial de compras | 3 | 3 h | Registro y visualización de transacciones. |
+
+</div>
+
+---
+
+### Estimación de requisitos no funcionales
+
+<div align="center">
+
+| Código | Descripción breve | Puntos de historia | Horas estimadas | Justificación breve |
+|:------:|:------------------|:------------------:|:---------------:|:--------------------|
+| **RNF-01** | Arquitectura basada en microservicios | 10 | 10 h | Configuración base y estructura del sistema. |
+| **RNF-02** | Cifrado de contraseñas y tokens | 8 | 8 h | Implementación de seguridad. |
+| **RNF-03** | Tiempo de respuesta ≤ 2 s | 5 | 5 h | Optimización y verificación. |
+| **RNF-04** | Disponibilidad mínima del 95 % | 3 | 3 h | Configuración y pruebas básicas. |
+| **RNF-05** | Compatibilidad con navegadores modernos | 5 | 5 h | Validación multiplataforma. |
+| **RNF-06** | Escalabilidad para decenas de usuarios | 5 | 5 h | Pruebas de carga básicas. |
+| **RNF-07** | Cumplimiento de estándares WCAG | 3 | 3 h | Revisión de accesibilidad. |
+| **RNF-08** | Portabilidad mediante Docker | 8 | 8 h | Contenedorización y despliegue local. |
+| **RNF-09** | Recuperación ante fallos | 5 | 5 h | Manejo de errores y mensajes al usuario. |
+| **RNF-10** | Código documentado y estandarizado | 5 | 5 h | Documentación técnica del proyecto. |
+
+</div>
+
+---
+
+### Resumen global de estimación
+
+<div align="center">
+
+| Tipo de requisito | Puntos totales | Horas estimadas | Porcentaje sobre el total |
+|:------------------|:--------------:|:---------------:|:-------------------------:|
+| Requisitos funcionales | 95 | 95 h | 62 % |
+| Requisitos no funcionales | 57 | 57 h | 38 % |
+| **Totales del proyecto** | **152** | **152 h** | **100 %** |
+
+</div>
+<br>
+
+El esfuerzo total estimado asciende a **152 horas de trabajo**, distribuido entre **4 miembros del equipo**, lo que supone aproximadamente **38 horas de dedicación por persona**.
+
+De esta manera, el desarrollo completo se considera realizable en un plazo de **unas 3 semanas de trabajo colaborativo**, manteniendo una carga de trabajo equilibrada y coherente con el alcance académico del proyecto ONDRA.
