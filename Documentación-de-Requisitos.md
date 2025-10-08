@@ -149,3 +149,30 @@ La especificación de requisitos de este proyecto se redacta con un nivel de gra
 - En los requisitos fuera de alcance, la explicitación de exclusiones (p. ej., pasarelas reales, ML avanzado, CDN) acota el tamaño efectivo de las historias y evita sobredimensionar el alcance, manteniendo una granularidad manejable en el contexto académico.
 
 Esta granularidad queda reforzada por la matriz de trazabilidad, que relaciona cada RF con sus RNF y FO correspondientes, identificando dependencias, conflictos y cobertura de calidad, y asegurando consistencia y verificabilidad a lo largo del ciclo de vida del proyecto.
+
+## Priorización de Requisitos
+
+### Requisitos Funcionales
+
+Código | Descripción | Tipo | Prioridad | Justificación
+-- | -- | -- | -- | --
+RF-01 | Registro de usuario | Estructural | 10 | Requisito fundamental que habilita todas las funcionalidades de usuario registrado. Sin registro no existe acceso al sistema.
+RF-02 | Inicio de sesión | Estructural | 10 | Imprescindible para autenticar usuarios y gestionar sesiones. Depende de RF-01 y es base para todas las operaciones autenticadas.
+RF-03 | Cierre de sesión | Estructural | 8 | Esencial para la seguridad del sistema y protección de cuentas de usuario. Completa el ciclo de autenticación.
+RF-04 | Edición de perfil de usuario | No estructural | 5 | Importante para la experiencia de usuario, permite personalización, pero no bloquea funcionalidades core.
+RF-05 | Perfil artístico de músico | Estructural | 9 | Critical para el modelo de negocio. Diferencia entre usuarios y músicos. Base para la publicación de contenido.
+RF-06 | Subida de canciones | Estructural | 10 | Funcionalidad core del sistema. Sin contenido musical la plataforma pierde su propósito principal.
+RF-07 | Organización en álbumes | No estructural | 6 | Importante para la estructura del catálogo, pero las canciones pueden existir sin álbumes inicialmente.
+RF-08 | Edición/eliminación de contenido | Estructural | 7 | Necesario para la gestión del catálogo por parte de músicos. Importante para mantener contenido actualizado.
+RF-09 | Búsqueda de música | Estructural | 9 | Funcionalidad esencial para la navegación y descubrimiento de contenido. Sin búsqueda, el catálogo es inaccesible.
+RF-10 | Vista previa para invitados | No estructural | 4 | Valor añadido para captación de usuarios, pero no crítico para el funcionamiento del sistema.
+RF-11 | Reproducción completa | Estructural | 10 | Funcionalidad core. Es el propósito principal de la plataforma desde la perspectiva del usuario.
+RF-12 | Lista de favoritos | No estructural | 5 | Mejora la experiencia de usuario y fomenta el engagement, pero no es crítico inicialmente.
+RF-13 | Valoración de canciones | No estructural | 4 | Aporta valor a la comunidad y ayuda al descubrimiento, pero es funcionalidad complementaria.
+RF-14 | Comentarios | No estructural | 3 | Fomenta interacción social, pero no es esencial para las funciones principales de la plataforma.
+RF-15 | Recomendaciones musicales | No estructural | 6 | Importante para mejorar la experiencia y el descubrimiento, diferenciador competitivo moderado.
+RF-16 | Historial de recomendaciones | No estructural | 3 | Complemento de RF-15, aporta valor añadido pero no es prioritario.
+RF-17 | Estadísticas para músicos | No estructural | 5 | Importante para músicos, aporta valor al modelo de negocio, pero no bloquea funcionalidades básicas.
+RF-18 | Compra simulada | No estructural | 7 | Importante para validar el modelo de monetización académico, aunque sea simulado.
+RF-19 | Confirmación de compra | No estructural | 6 | Necesario para completar el flujo de RF-18 y proporcionar feedback al usuario.
+RF-20 | Historial de compras | No estructural | 4 | Complemento de RF-18 y RF-19, mejora trazabilidad pero no es crítico.
