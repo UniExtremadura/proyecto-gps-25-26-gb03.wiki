@@ -150,6 +150,8 @@ La especificación de requisitos de este proyecto se redacta con un nivel de gra
 
 Esta granularidad queda reforzada por la matriz de trazabilidad, que relaciona cada RF con sus RNF y FO correspondientes, identificando dependencias, conflictos y cobertura de calidad, y asegurando consistencia y verificabilidad a lo largo del ciclo de vida del proyecto.
 
+---
+
 ## Priorización de Requisitos
 La priorización de requisitos es un proceso fundamental que permite al equipo de desarrollo establecer un orden lógico de implementación, maximizando el valor entregado en cada iteración y garantizando que las funcionalidades más críticas se desarrollen en primer lugar.
 
