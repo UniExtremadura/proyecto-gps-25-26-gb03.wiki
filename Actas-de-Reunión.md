@@ -120,8 +120,8 @@
 | Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 08/10/2025       | Completado |
 | Finalizar la priorización del backlog inicial                         | Miguel Ángel     | 08/10/2025       | Completado |
 | Asignar puntos de historia a cada requisito priorizado                | César            | 08/10/2025       | Completado |
-| Calcular la duración estimada del proyecto en sprints                 | José María       | 09/10/2025       | Pendiente  |
-| Elaborar informe de coste total del proyecto                          | Eugenia          | 09/10/2025       | Pendiente  |
+| Calcular la duración estimada del proyecto en sprints                 | José María       | 09/10/2025       |  Completado  |
+| Elaborar informe de coste total del proyecto                          | Eugenia          | 09/10/2025       |  Completado  |
 | Revisar y aprobar planificación general del proyecto                  | Todo el equipo   | 09/10/2025       | Completado |
 | Crear el proyecto en ProjectLibre con tareas y recursos definidos     | Todo el equipo   | 10/10/2025       | Pendiente  |
 
