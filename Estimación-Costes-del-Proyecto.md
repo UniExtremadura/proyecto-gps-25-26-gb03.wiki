@@ -1,28 +1,54 @@
-### Cálculo del Coste
+El cálculo del coste del proyecto ONDRA se realiza con el objetivo de estimar el valor económico del esfuerzo humano necesario para su desarrollo. Aunque el contexto es académico y no se contemplan gastos monetarios reales, este análisis permite valorar el coste del trabajo efectivo en función de los roles, las horas dedicadas y las tarifas de referencia del sector.
 
-El cálculo de costes del proyecto **Ondra** se ha realizado en base al esfuerzo estimado del equipo de trabajo, considerando la composición estable de los distintos roles, su dedicación semanal efectiva al proyecto y el número total de sprints planificados.
+De acuerdo con las directrices de planificación en proyectos ágiles, el cálculo del coste parte de la composición estable del equipo, el número de sprints previstos y el coste medio por sprint, obteniendo así el coste total del lanzamiento o versión.
 
-En nuestro caso, el proyecto contempla **6 sprints semanales**. Para cada rol se ha determinado la **capacidad efectiva semanal** (horas realmente dedicadas al proyecto), teniendo en cuenta el tiempo invertido en desarrollo, actividades de gestión y reuniones. Posteriormente, se ha multiplicado dicha capacidad por el número total de sprints para obtener el **total de horas** que cada perfil aportará durante el ciclo de desarrollo. A partir de estas horas totales y del coste por hora asociado a cada rol, se ha calculado el **coste global del proyecto**.
 
-La siguiente tabla muestra el detalle del cálculo:
 
-| Rol             | Horas efectivas/semana | Nº Sprints | Horas totales | Coste/hora (€) | Coste total (€) |
-|-----------------|-------------------------|------------|----------------|----------------|------------------|
-| Product Owner   | 3 h                     | 6          | 18 h           | 45 €/h         | 810 €            |
-| Scrum Master    | 3 h                     | 6          | 18 h           | 40 €/h         | 720 €            |
-| Tech Lead       | 5 h                     | 6          | 30 h           | 50 €/h         | 1 500 €          |
-| DevOps / QA     | 4 h                     | 6          | 24 h           | 38 €/h         | 912 €            |
-| Developer       | 6 h                     | 6          | 36 h           | 35 €/h         | 1 260 €          |
-| **Total**       | —                       | —          | **126 h**      | —              | **5 202 €**       |
+## 10.1 Costes por rol
 
-**Coste total base del proyecto:** `5 202 €`
+El cálculo de los costes del proyecto ONDRA se ha realizado a partir de las horas estimadas por rol y las tarifas medias de mercado en España para 2025. Estas tarifas incluyen los costes de empresa (salario, seguridad social, gastos generales y margen comercial).
 
-Con el fin de garantizar una estimación más realista y cubrir posibles imprevistos, se aplica un **margen de contingencia del 20 %** sobre el coste base. Este margen contempla factores como reuniones adicionales, incidencias técnicas, tareas no planificadas o retrasos potenciales en el desarrollo.
+| Rol            | Horas estimadas | Tarifa media (€/h) | Coste total (€) |
+|----------------|------------------:|-------------------:|-----------------:|
+| Product Owner  |               40 | 40 €               | 1 600 €          |
+| Scrum Master   |               40 | 38 €               | 1 520 €          |
+| Tech Lead      |               43 | 45 €               | 1 935 €          |
+| DevOps / QA    |               40 | 40 €               | 1 600 €          |
+| Developer      |               43 | 35 €               | 1 505 €          |
+| **Total**      |              206 |                    | **8 160 €**      |
 
-**Coste total estimado del proyecto:** `6 242,40 €`
 
----
 
-### Conclusión
+## 10.2 Coste total base
 
-Este cálculo proporciona una aproximación del coste total del proyecto **Ondra**, teniendo en cuenta el esfuerzo efectivo de cada rol durante el desarrollo, el número de sprints planificados y un margen de contingencia adecuado. Esta estimación facilita la **planificación financiera** y asegura la **viabilidad del proyecto** dentro de los recursos disponibles.
+Siguiendo las prácticas de planificación en proyectos ágiles, el coste total se calcula considerando una composición estable del equipo y el número de sprints previstos.
+
+- Número de sprints: **3**  
+- Capacidad total del equipo por sprint: **77 h**  
+- Tarifa media ponderada: **39,6 €/h**
+
+Cálculo:
+- Coste por sprint = 77 h × 39,6 €/h = **3 049,20 €**  
+- Coste total base = 3 049,20 € × 3 sprints = **9 147,60 €**
+
+Por tanto, el coste total base del lanzamiento estimado bajo metodología ágil es de **9 147,60 €**, lo que se alinea estrechamente con el cálculo derivado de las horas totales del equipo (8 160 €), confirmando la coherencia del esfuerzo estimado.
+
+
+
+## 10.3 Margen de contingencia
+
+Para cubrir imprevistos, riesgos técnicos o posibles incrementos en el esfuerzo, se aplica un margen de contingencia del **10%** sobre el coste base:
+
+- Margen de contingencia = 9 147,60 € × 0,10 = **914,76 €**
+
+Este margen actúa como un colchón para asegurar que el proyecto pueda finalizar con éxito incluso si surgen desviaciones menores de tiempo o recursos.
+
+
+
+## 10.4 Coste total estimado
+
+El coste total estimado del proyecto ONDRA, incluyendo el margen de contingencia, se calcula sumando el coste base y el margen:
+
+- 9 147,60 € + 914,76 € = **10 062,36 €**
+
+Por lo tanto, el presupuesto global estimado para la ejecución del proyecto ONDRA bajo un enfoque ágil asciende a **10 062,36 €**. Este importe refleja el coste del esfuerzo humano distribuido en tres sprints, considerando un equipo estable, sin costes de infraestructura adicionales, y un margen de contingencia adecuado para asegurar la finalización exitosa del desarrollo.
