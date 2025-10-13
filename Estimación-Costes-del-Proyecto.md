@@ -51,4 +51,4 @@ El coste total estimado del proyecto ONDRA, incluyendo el margen de contingencia
 
 - 9 147,60 € + 914,76 € = **10 062,36 €**
 
-Por lo tanto, el presupuesto global estimado para la ejecución del proyecto ONDRA bajo un enfoque ágil asciende a **10 062,36 €**. Este importe refleja el coste del esfuerzo humano distribuido en tres sprints, considerando un equipo estable, sin costes de infraestructura adicionales, y un margen de contingencia adecuado para asegurar la finalización exitosa del desarrollo.
+Por lo tanto, el presupuesto global estimado para la ejecución del proyecto ONDRA bajo un enfoque ágil asciende a **10 062,36 €**. Este importe refleja el coste del esfuerzo humano distribuido en tres sprints, considerando un equipo estable y un margen de contingencia adecuado para asegurar la finalización exitosa del desarrollo.
