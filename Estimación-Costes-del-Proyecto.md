@@ -4,7 +4,7 @@ De acuerdo con las directrices de planificación en proyectos ágiles, el cálcu
 
 
 
-## 10.1 Costes por rol
+## Costes por rol
 
 El cálculo de los costes del proyecto ONDRA se ha realizado a partir de las horas estimadas por rol y las tarifas medias de mercado en España para 2025. Estas tarifas incluyen los costes de empresa (salario, seguridad social, gastos generales y margen comercial).
 
@@ -19,7 +19,7 @@ El cálculo de los costes del proyecto ONDRA se ha realizado a partir de las hor
 
 
 
-## 10.2 Coste total base
+## Coste total base
 
 Siguiendo las prácticas de planificación en proyectos ágiles, el coste total se calcula considerando una composición estable del equipo y el número de sprints previstos.
 
@@ -35,7 +35,7 @@ Por tanto, el coste total base del lanzamiento estimado bajo metodología ágil 
 
 
 
-## 10.3 Margen de contingencia
+## Margen de contingencia
 
 Para cubrir imprevistos, riesgos técnicos o posibles incrementos en el esfuerzo, se aplica un margen de contingencia del **10%** sobre el coste base:
 
@@ -45,7 +45,7 @@ Este margen actúa como un colchón para asegurar que el proyecto pueda finaliza
 
 
 
-## 10.4 Coste total estimado
+## Coste total estimado
 
 El coste total estimado del proyecto ONDRA, incluyendo el margen de contingencia, se calcula sumando el coste base y el margen:
 
