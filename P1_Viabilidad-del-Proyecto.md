@@ -48,6 +48,7 @@ Esta metodología permite asignar la carga de forma proporcional, considerando q
 | **Total equipo** | - | **231 h** | **100%** | **206 h** | **89%** |
 
 <br>
+<br>
 
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': { 'pieOuterStrokeWidth':'3px', 'pieInnerStrokeWidth':'3px', 'pieOpacity':'1', 'pie1':'#0a2463', 'pie2':'#1e5090', 'pie3':'#2a7fd1', 'pie4':'#5ba3f5', 'pie5':'#003d99', 'pieSectionTextColor':'#ffffff'}}}%%
