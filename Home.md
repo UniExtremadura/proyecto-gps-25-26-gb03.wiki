@@ -10,7 +10,7 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 
 ---
 
-## Documentación del proyecto
+## Índice del proyecto
 
 ### P1 - Planificación
 
