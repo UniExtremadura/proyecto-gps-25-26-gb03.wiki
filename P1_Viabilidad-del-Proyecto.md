@@ -1,3 +1,6 @@
+
+![Viabilidad del Proyecto](https://github.com/user-attachments/assets/ac144f78-9cfc-4322-8096-6b119882bc9f)
+
 ## Análisis de la viabilidad general
 
 El análisis de viabilidad del proyecto ONDRA tiene como objetivo determinar si el desarrollo planteado puede completarse con los recursos humanos, temporales y técnicos disponibles, garantizando el cumplimiento de los objetivos funcionales definidos y la calidad esperada del producto final.
