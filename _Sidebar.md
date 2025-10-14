@@ -1,4 +1,5 @@
-# 🏠 GB03 - Plataforma de Música
+
+<img width="1500" height="360" alt="image" src="https://github.com/user-attachments/assets/5e904749-0bc3-4c3c-8493-685c3b230e9e" />
 
 ### 🧩 P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
