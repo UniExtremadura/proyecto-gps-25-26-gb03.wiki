@@ -305,4 +305,6 @@ Cada punto de historia se ha considerado equivalente a **1 hora de trabajo efect
 | **Actividades QA y documentación** | 20 | 20 h | 9,70% |
 | **Totales del proyecto** | **206** | **206 h** | **100%** |
 
+<br>
+
 El esfuerzo total estimado asciende a **206 horas de trabajo efectivo**, distribuidas entre los cinco miembros del equipo, lo que supone una carga promedio de **41 horas por persona** durante las tres semanas del proyecto.
