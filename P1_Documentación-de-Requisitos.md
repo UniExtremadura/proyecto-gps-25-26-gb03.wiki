@@ -294,7 +294,7 @@ Cada punto de historia se ha considerado equivalente a **1 hora de trabajo efect
 
 ---
 
-## Resumen global de estimación
+### Resumen global de estimación
 
 <br>
 
