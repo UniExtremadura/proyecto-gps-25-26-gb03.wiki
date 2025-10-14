@@ -1,5 +1,7 @@
 ## Contexto de los procesos de desarrollo
 
+![Identificación del Modelo del Proceso de Desarrollo](https://github.com/user-attachments/assets/2ff4cd49-5526-40ba-b460-6f424ee8fade)
+
 Un proceso de desarrollo de software define los pasos necesarios para transformar los requisitos de un cliente en un sistema funcional. Aunque existen diferentes enfoques, todos incluyen actividades esenciales como:  
 
 - **Especificación:** recopilación y definición de requisitos.  
