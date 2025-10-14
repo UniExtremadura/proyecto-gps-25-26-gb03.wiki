@@ -1,3 +1,4 @@
+![Banner2](https://github.com/user-attachments/assets/b5507a01-488c-47ad-ae69-c5c0e75c740d)
 El cálculo del coste del proyecto ONDRA se realiza con el objetivo de estimar el valor económico del esfuerzo humano necesario para su desarrollo. Aunque el contexto es académico y no implica gastos monetarios reales, este análisis permite valorar el coste teórico del trabajo efectivo considerando los roles del equipo, las horas dedicadas y las tarifas de referencia del sector tecnológico.
 
 De acuerdo con las directrices de planificación en proyectos ágiles, el cálculo del coste parte de la composición estable del equipo, el número de sprints previstos y el coste medio estimado por sprint, lo que permite determinar el coste total del lanzamiento o versión inicial del sistema.
