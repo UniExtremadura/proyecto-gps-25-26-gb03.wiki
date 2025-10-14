@@ -1,3 +1,4 @@
+![Banners3](https://github.com/user-attachments/assets/9c7e05ec-95be-4239-a9a5-f5c94f29524e)
 ## Sobre el equipo
 
 El equipo de trabajo está conformado por los profesionales de [JAMEC S.L.](./P1_Definición-de-la-Empresa-de-Desarrollo-Software), organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura busca simular el funcionamiento de un entorno profesional real de desarrollo de software, fomentando la colaboración, la comunicación y la aplicación práctica de metodologías ágiles. 
