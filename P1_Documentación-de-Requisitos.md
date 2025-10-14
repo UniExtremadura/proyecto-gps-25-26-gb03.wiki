@@ -152,21 +152,6 @@ Para el proyecto ONDRA se ha adoptado el **método MoSCoW**, adaptado a una esca
 - **Could have (Valor añadido) – Prioridad 2-4**: Requisitos deseables que mejoran la experiencia de usuario, pero no son críticos.
 - **Won't have (Descartados) – Prioridad 0-1**: Requisitos identificados pero no implementados en esta fase.
 
-### Criterios de priorización
-
-Para asignar la prioridad a cada requisito se han considerado:
-
-**Requisitos funcionales:**
-- Dependencias técnicas entre requisitos
-- Valor aportado al usuario final
-- Riesgo técnico e impacto arquitectónico
-- Distinción entre requisitos estructurales (mayor prioridad) y no estructurales
-
-**Requisitos no funcionales:**
-- Impacto transversal en el sistema
-- Aspectos críticos de seguridad y cumplimiento normativo
-- Requisitos esenciales para la viabilidad del desarrollo
-
 ---
 
 ## Prioridad en los requisitos funcionales
