@@ -1,3 +1,6 @@
+
+![Actas de Reunión](https://github.com/user-attachments/assets/667a8863-7c29-4482-976c-9e1505e95759)
+
 # Acta de Reunión 1 Octubre
 
 **Fecha:** 01/10/2025  
