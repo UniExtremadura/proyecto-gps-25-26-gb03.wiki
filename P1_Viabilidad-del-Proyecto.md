@@ -62,4 +62,28 @@ pie title Distribución de horas por rol
 
 ---
 
-## Gráficas de viabilidad
+<h2>Gráficas de viabilidad</h2>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/66d0b9de-f672-4553-9df8-50efeb9fbf08" 
+       alt="Viabilidad por rol" 
+       width="800" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0e2bae12-9ce2-4800-abcc-bac83c2517a5" 
+       alt="Viabilidad Sprint" 
+       width="800" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f6e3b54c-363d-46e7-ad4e-b9543d8ae6cd" 
+       alt="Viabilidad Dimensiones" 
+       width="800" />
+</p>
