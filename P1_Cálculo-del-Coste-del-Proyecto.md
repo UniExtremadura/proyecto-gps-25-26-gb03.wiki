@@ -12,12 +12,12 @@ El cálculo de los costes del proyecto ONDRA se ha realizado a partir de las hor
 
 | Rol | Horas estimadas | Tarifa media (€/h) | Coste total (€) |
 |-----|-----------------|-------------------|-----------------|
-| Product Owner | 40 | 40 € | 1600 € |
-| Scrum Master | 40 | 38 € | 1520 € |
-| Tech Lead | 43 | 45 € | 1935 € |
-| DevOps / QA | 40 | 40 € | 1600 € |
-| Developer | 43 | 35 € | 1505 € |
-| **Total** | **206** | **-** | **8160 €** |
+| Product Owner | 40 | 40 € | 1.600 € |
+| Scrum Master | 40 | 38 € | 1.520 € |
+| Tech Lead | 43 | 45 € | 1.935 € |
+| DevOps / QA | 40 | 40 € | 1.600 € |
+| Developer | 43 | 35 € | 1.505 € |
+| **Total** | **206** | **—** | **8.160 €** |
 
 <br>
 
@@ -28,10 +28,11 @@ El cálculo de los costes del proyecto ONDRA se ha realizado a partir de las hor
 Siguiendo las prácticas de planificación en proyectos ágiles, el coste total se calcula considerando una composición estable del equipo y el número de sprints previstos.
 
 - **Número de sprints:** 3
-- **Capacidad total del equipo por sprint:** 77 horas
-- **Tarifa media ponderada:** 39,6 €/h
+- **Horas totales estimadas:** 206 horas
+- **Horas promedio por sprint:** 68,67 h
+- **Tarifa media ponderada:** 39,61 €/h
 
-**Coste base = 3 sprints × 77 h/sprint × 39,6 €/h = 9148,51 €**
+**Coste base total = 206 horas × 39,61 €/h = 8.159,66 € ≈ 8.160 €**
 
 ---
 
@@ -39,7 +40,7 @@ Siguiendo las prácticas de planificación en proyectos ágiles, el coste total 
 
 Para cubrir imprevistos, riesgos técnicos o posibles incrementos en el esfuerzo, se aplica un margen de contingencia del 10% sobre el coste base.
 
-**Margen de contingencia = 9148,51 € × 10% = 914,85 €**
+**Margen de contingencia = 8.160 € × 10% = 816 €**
 
 Este margen actúa como un colchón financiero para asegurar que el proyecto pueda finalizar con éxito incluso si surgen desviaciones menores de tiempo o recursos.
 
@@ -49,6 +50,8 @@ Este margen actúa como un colchón financiero para asegurar que el proyecto pue
 
 El coste total estimado del proyecto ONDRA, incluyendo el margen de contingencia, se calcula sumando el coste base y el margen:
 
-**Coste total = 9148,51 € + 914,85 € = 10062,36 €**
+**Coste total = 8.160 € + 816 € = 8.976 €**
 
-Por lo tanto, el presupuesto global estimado para la ejecución del proyecto ONDRA bajo un enfoque ágil asciende a **10062,36 €**. Este importe refleja el coste del esfuerzo humano distribuido en tres sprints, considerando un equipo estable, sin costes de infraestructura adicionales, y un margen de contingencia adecuado para asegurar la finalización exitosa del desarrollo.
+Por lo tanto, el presupuesto global estimado para la ejecución del proyecto ONDRA bajo un enfoque ágil asciende a **8.976 €**. Este importe refleja el coste del esfuerzo humano distribuido en tres sprints, considerando un equipo estable, sin costes de infraestructura adicionales, y un margen de contingencia adecuado para asegurar la finalización exitosa del desarrollo.
+
+**Coste medio por sprint: 2.992 €**
