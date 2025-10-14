@@ -1,5 +1,6 @@
 
-<img width="1500" height="360" alt="image" src="https://github.com/user-attachments/assets/5e904749-0bc3-4c3c-8493-685c3b230e9e" />
+<img width="200" height="200" alt="Logo ondra" src="https://github.com/user-attachments/assets/14c0852c-36c9-49aa-a9df-041ef2c54133" />
+
 
 ### 🧩 P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
