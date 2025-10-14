@@ -1,9 +1,9 @@
 # 🏠 GB03 - Plataforma de Música
 
-### P0 - Fase Inicial
+### 🧩 P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
 
-### P1 - Planificación
+### 📅 P1 - Planificación
 - [Empresa de Desarrollo Software](./P1_Definición-de-la-Empresa-de-Desarrollo-Software)
 - [Definición del Producto](./P1_Definición-del-Producto)
 - [Definición del Equipo de Trabajo](./P1_Definición-del-Equipo-de-Trabajo)
@@ -14,5 +14,5 @@
 - [Planificación del Proyecto](./P1_Planificación-del-Proyecto)
 - [Cálculo del Coste del Proyecto](./P1_Cálculo-del-Coste-del-Proyecto)
 
-### 📅 Actas
+### 📝 Actas
 - [Actas de reunión](./Actas-de-Reunión)
