@@ -13,11 +13,19 @@ Desde la perspectiva de negocio, **Ondra** se fundamenta en la creciente demanda
 
 ---
 
+## Contexto
+El desarrollo de **Ondra** se realiza en un entorno académico con el objetivo de aplicar **metodologías ágiles, patrones arquitectónicos modernos y buenas prácticas de ingeniería de software**.  
+
+Se busca representar un caso práctico de aplicación realista de los conceptos estudiados, integrando las dimensiones **técnica, organizativa y de usuario** en un entorno controlado.
+
+---
+
 ## Supuestos iniciales
 - Funcionamiento en un entorno educativo y controlado, con un número limitado de usuarios y contenidos.  
 - Pasarela de pagos y otros servicios externos implementados de manera **simulada**.  
 - Recomendaciones basadas en **preferencias iniciales del usuario**, sin algoritmos avanzados de aprendizaje automático.  
 - Infraestructura dimensionada para soportar únicamente **fases de prueba y demostración**.  
+- Prioridad en la **modularidad y mantenibilidad** sobre optimización de rendimiento o escalabilidad masiva.
 
 ---
 
@@ -28,7 +36,22 @@ Desde la perspectiva de negocio, **Ondra** se fundamenta en la creciente demanda
 - **Soporte a artistas:** canal de visibilidad y gestión de contenidos para creadores independientes.  
 - **Personalización:** recomendaciones y funciones básicas adaptadas a las preferencias del usuario. 
 
---- 
+---
+
+## Métricas de éxito
+| Categoría | Indicador | Criterio de éxito |
+|-----------|-----------|-----------------|
+| Usabilidad | Tiempo medio para completar una acción básica (registro, búsqueda, reproducción) | < 10 segundos |
+| Estabilidad | Porcentaje de pruebas superadas sin errores críticos | ≥ 95 % |
+| Rendimiento | Tiempo medio de carga de página | ≤ 2 segundos |
+| Cobertura funcional | Funcionalidades implementadas respecto a las planificadas | ≥ 90 % |
+| Satisfacción del usuario | Valoración media en cuestionarios internos | ≥ 8/10 |
+| Documentación técnica | Porcentaje de módulos correctamente documentados | 100 % |
+| Cumplimiento académico | Alineación con los objetivos del trabajo y entregables previstos | 100 % |
+
+Estas métricas permiten evaluar de forma objetiva la **eficacia del desarrollo**, la **calidad del producto final** y la **coherencia con los objetivos estratégicos** planteados.
+
+---
 
 ## Funcionalidades principales
 Las funcionalidades clave se organizan según los perfiles de usuario y los servicios esenciales:  
