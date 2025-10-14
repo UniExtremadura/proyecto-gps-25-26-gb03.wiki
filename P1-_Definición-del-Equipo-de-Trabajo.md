@@ -1,6 +1,6 @@
 ## Sobre el equipo
 
-El equipo de trabajo está conformado por los profesionales de [JAMEC S.L.](./P1_Definición-de-la-Empresa-de-Desarrollo-de-Software), organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura busca simular el funcionamiento de un entorno profesional real de desarrollo de software, fomentando la colaboración, la comunicación y la aplicación práctica de metodologías ágiles. 
+El equipo de trabajo está conformado por los profesionales de [JAMEC S.L.](./P1_Definición-de-la-Empresa-de-Desarrollo-Software), organizados en distintos roles para cubrir todas las fases del proyecto. Esta estructura busca simular el funcionamiento de un entorno profesional real de desarrollo de software, fomentando la colaboración, la comunicación y la aplicación práctica de metodologías ágiles. 
 
 Cada miembro desempeña un rol específico que contribuye al cumplimiento de los objetivos del proyecto, garantizando que todas las fases —desde la definición de requisitos hasta la entrega y validación del producto— estén cubiertas de manera eficaz.
 
