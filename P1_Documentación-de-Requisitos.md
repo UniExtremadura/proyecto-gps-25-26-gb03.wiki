@@ -154,7 +154,7 @@ Para el proyecto ONDRA se ha adoptado el **método MoSCoW**, adaptado a una esca
 
 ---
 
-## Prioridad en los requisitos funcionales
+### Prioridad en los requisitos funcionales
 
 <br>
 
@@ -185,7 +185,7 @@ Para el proyecto ONDRA se ha adoptado el **método MoSCoW**, adaptado a una esca
 
 ---
 
-## Prioridad en los requisitos no funcionales
+### Prioridad en los requisitos no funcionales
 
 <br>
 
@@ -206,7 +206,7 @@ Para el proyecto ONDRA se ha adoptado el **método MoSCoW**, adaptado a una esca
 
 ---
 
-## Síntesis de la priorización general
+### Síntesis de la priorización general
 
 <br>
 
