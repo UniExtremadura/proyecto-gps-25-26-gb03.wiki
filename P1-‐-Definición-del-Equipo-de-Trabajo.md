@@ -8,6 +8,8 @@ Cada miembro desempeña un rol específico que contribuye al cumplimiento de los
 
 ## Roles e Integrantes
 
+<br>
+
 | Nombre         | Rol            | Funciones principales                                                                 |
 |----------------|----------------|----------------------------------------------------------------------------------------|
 | **Eugenia**     | Product Owner  | Define y prioriza los requisitos, representa las necesidades del cliente y valida los resultados. |
@@ -15,6 +17,8 @@ Cada miembro desempeña un rol específico que contribuye al cumplimiento de los
 | **José María**  | Tech Lead      | Diseña la arquitectura del sistema, guía las decisiones técnicas y supervisa la calidad del código. |
 | **Miguel Ángel**| DevOps / QA    | Gestiona la integración y despliegue continuo, ejecuta pruebas y garantiza la calidad del producto. |
 | **Alberto**     | Developer      | Implementa las funcionalidades, desarrolla el código y participa en pruebas y mantenimiento. |
+
+<br>
 
 ---
 
@@ -26,13 +30,15 @@ En él se establecen los **roles, responsabilidades, principios de colaboración
 
 Este documento sirve como referencia de **alineamiento y cohesión interna**, asegurando que todos los integrantes compartan una visión común del proyecto y mantengan una **comunicación efectiva** durante todo el ciclo de vida del desarrollo.  
 
-El Team Charter completo puede consultarse [aquí](./Team%20Charter)
+El Team Charter completo puede consultarse [aquí](./Team%20Charter).
 
 ---
 
 ## Capacidad del equipo
 
 Para estimar la carga de trabajo asumible, se calculó la capacidad efectiva disponible de cada miembro, expresada en **horas-esfuerzo semanales**, descontando tiempo de otras actividades académicas/personales y ceremonias de Scrum.  
+
+<br>
 
 | Miembro         | Horas por semana | Otros proyectos | Tiempo personal | Actividades SCRUM | Horas-Esfuerzo Disponible |
 |-----------------|----------------|----------------|----------------|------------------|---------------------------|
@@ -41,7 +47,9 @@ Para estimar la carga de trabajo asumible, se calculó la capacidad efectiva dis
 | José María      | 25             | 4              | 3              | 2                | 16                        |
 | Miguel Ángel    | 25             | 3              | 3              | 2                | 15                        |
 | Alberto         | 25             | 4              | 3              | 2                | 16                        |
-| **Total**       |                |                |                |                  | 77                        |
+| **Total**       |                |                |                |                  | **77**                    |
+
+<br>
 
 El equipo cuenta con **77 horas disponibles por semana**, lo que sirve como referencia para la planificación de sprints y asignación de tareas.  
 
