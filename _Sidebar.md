@@ -1,4 +1,4 @@
-<img width="300" height="50" alt="Logo Ondra" src="https://github.com/user-attachments/assets/1984e68a-da3a-44d1-88e2-3403f7a9b47c" />
+<img width="300" height="50" alt="Proyecto nuevo" src="https://github.com/user-attachments/assets/ea862971-b50b-49a6-af91-e3672343bf12" />
 
 ### 🧩 P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
