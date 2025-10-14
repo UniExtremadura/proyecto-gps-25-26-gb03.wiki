@@ -1,4 +1,4 @@
-![Banner1](https://github.com/user-attachments/assets/87b7034a-96d7-4adc-a17c-b4584640f04d)
+![Banner1](https://github.com/user-attachments/assets/a6843eb9-8935-40b6-b950-ee617821376e)
 ## Propósito y Alcance
 - **Objetivos principales**  
   - Desarrollo de un sistema de registro, exploración y reproducción musical en streaming.  
