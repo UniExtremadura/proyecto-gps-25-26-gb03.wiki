@@ -49,8 +49,6 @@ Esta metodología permite asignar la carga de forma proporcional, considerando q
 
 <br>
 
-## Gráficas de viabilidad
-
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': { 'pieOuterStrokeWidth':'3px', 'pieInnerStrokeWidth':'3px', 'pieOpacity':'1', 'pie1':'#0a2463', 'pie2':'#1e5090', 'pie3':'#2a7fd1', 'pie4':'#5ba3f5', 'pie5':'#003d99', 'pieSectionTextColor':'#ffffff'}}}%%
 pie title Distribución de horas por rol
@@ -60,3 +58,7 @@ pie title Distribución de horas por rol
     "Miguel Ángel (DevOps/QA)" : 40
     "Alberto (Developer)" : 43
 ```
+
+---
+
+## Gráficas de viabilidad
