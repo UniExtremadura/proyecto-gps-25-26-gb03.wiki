@@ -242,6 +242,8 @@ Cada punto de historia se ha considerado equivalente a **1 hora de trabajo efect
 | **RF-20** | Historial de compras | 4 | 4 h | Registro y visualización de transacciones. |
 | **Subtotal RF** | | **116** | **116 h** | |
 
+<br>
+
 ---
 
 ### Estimación de requisitos no funcionales
@@ -262,6 +264,8 @@ Cada punto de historia se ha considerado equivalente a **1 hora de trabajo efect
 | **RNF-10** | Código documentado y estandarizado | 6 | 6 h | Documentación técnica del proyecto. |
 | **Subtotal RNF** | | **70** | **70 h** | |
 
+<br>
+
 ---
 
 ### Actividades transversales (QA, integración, documentación)
@@ -274,6 +278,8 @@ Cada punto de historia se ha considerado equivalente a **1 hora de trabajo efect
 | **QA-02** | Pruebas de aceptación y revisión de sprint | 5 | 5 h | Validación funcional con criterios de aceptación. |
 | **QA-03** | Documentación de endpoints, APIs y despliegue | 5 | 5 h | Soporte técnico y reproducibilidad del sistema. |
 | **Subtotal QA** | | **20** | **20 h** | |
+
+<br>
 
 ---
 
