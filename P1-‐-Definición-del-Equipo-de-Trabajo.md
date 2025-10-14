@@ -21,6 +21,7 @@ Cada miembro desempeña un rol específico que contribuye al cumplimiento de los
 ## Team Charter
 
 El **Team Charter** constituye el documento base que define la identidad, estructura y valores del equipo de trabajo del proyecto **ONDRA**.  
+
 En él se establecen los **roles, responsabilidades, principios de colaboración y compromisos** que guían el desarrollo bajo el marco **Scrum**.  
 
 Este documento sirve como referencia de **alineamiento y cohesión interna**, asegurando que todos los integrantes compartan una visión común del proyecto y mantengan una **comunicación efectiva** durante todo el ciclo de vida del desarrollo.  
