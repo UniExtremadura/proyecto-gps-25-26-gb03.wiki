@@ -1,8 +1,6 @@
 # 🏠 GB03 - Plataforma de Música
 
-## 📘 Índice
-
-### P0 - Primeros pasos
+### P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
 
 ### P1 - Planificación
