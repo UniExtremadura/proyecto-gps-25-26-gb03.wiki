@@ -39,6 +39,9 @@ Se busca representar un caso práctico de aplicación realista de los conceptos 
 ---
 
 ## Métricas de éxito
+
+<br>
+
 | Categoría | Indicador | Criterio de éxito |
 |-----------|-----------|-----------------|
 | Usabilidad | Tiempo medio para completar una acción básica (registro, búsqueda, reproducción) | < 10 segundos |
@@ -48,6 +51,8 @@ Se busca representar un caso práctico de aplicación realista de los conceptos 
 | Satisfacción del usuario | Valoración media en cuestionarios internos | ≥ 8/10 |
 | Documentación técnica | Porcentaje de módulos correctamente documentados | 100 % |
 | Cumplimiento académico | Alineación con los objetivos del trabajo y entregables previstos | 100 % |
+
+<br>
 
 Estas métricas permiten evaluar de forma objetiva la **eficacia del desarrollo**, la **calidad del producto final** y la **coherencia con los objetivos estratégicos** planteados.
 
