@@ -10,7 +10,7 @@ Dado que el equipo está compuesto por estudiantes, se ha adaptado Scrum a nuest
 
 Siguiendo la metodología **Scrum**, el equipo de trabajo está organizado en roles claramente definidos y coordinados para cubrir todas las fases del proyecto.  
 
-Los miembros y sus funciones ya se han detallado en el apartado [Equipo de Trabajo](./P1_Definición-del-Equipo-de-Trabajo), donde se describen sus roles y funciones principales.
+Los miembros y sus funciones ya se han detallado en el apartado [Equipo de Trabajo](./P1_Definicion-del-Equipo-de-Trabajo), donde se describen sus roles y funciones principales.
 
 ---
 
