@@ -1,3 +1,6 @@
+
+![Documentación de Requisitos](https://github.com/user-attachments/assets/02c29a96-a80e-40c7-b00a-70b0ef20fa41)
+
 ## Introducción
 
 Este apartado recoge y organiza los requisitos del sistema desarrollado en el marco del proyecto académico ONDRA.
