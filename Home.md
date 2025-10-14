@@ -1,6 +1,4 @@
 ![Home](https://github.com/user-attachments/assets/e49f627f-b75b-461f-9ad2-a90716532277)
-## Introducción
-
 
 Bienvenido/a a la wiki del grupo **GB03** para la asignatura _Gestión de Proyectos Software_ (GPS).  
 
@@ -12,7 +10,7 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 
 ---
 
-## Índice del proyecto
+## Índice
 
 ### P1 - Planificación
 
