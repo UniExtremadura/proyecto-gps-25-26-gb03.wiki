@@ -1,5 +1,6 @@
 
-<img width="200" height="200" alt="Logo ondra" src="https://github.com/user-attachments/assets/14c0852c-36c9-49aa-a9df-041ef2c54133" />
+<img width="250" height="150" alt="logo " src="https://github.com/user-attachments/assets/f38492c8-b8ee-4d41-be19-0b76008ac3a0" />
+
 
 
 ### 🧩 P0 - Fase Inicial
