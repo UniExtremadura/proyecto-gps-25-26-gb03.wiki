@@ -1,3 +1,4 @@
+![Banners4](https://github.com/user-attachments/assets/074b68fe-42ef-4e1c-9f38-e31ea2989c43)
 Para el desarrollo de este proyecto académico, se ha adoptado **Scrum** como marco de trabajo ágil. Este enfoque permite organizar el trabajo en iteraciones cortas, fomentar la colaboración y garantizar entregas funcionales de forma constante.  
 
 Dado que el equipo está compuesto por estudiantes, se ha adaptado Scrum a nuestro horario y disponibilidad, manteniendo sus principios y buenas prácticas.
