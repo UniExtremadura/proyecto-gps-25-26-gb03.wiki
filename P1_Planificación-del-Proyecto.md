@@ -1,3 +1,6 @@
+
+![Planificación del Proyecto](https://github.com/user-attachments/assets/4ca6dc5f-20b8-4fea-a8bf-e97050d3478e)
+
 ## Definición de sprints/iteraciones
 
 El proyecto se estructura en **tres sprints principales** de una semana de duración cada uno, adaptados al calendario académico y a la disponibilidad del equipo.
