@@ -30,7 +30,7 @@ En él se establecen los **roles, responsabilidades, principios de colaboración
 
 Este documento sirve como referencia de **alineamiento y cohesión interna**, asegurando que todos los integrantes compartan una visión común del proyecto y mantengan una **comunicación efectiva** durante todo el ciclo de vida del desarrollo.  
 
-El Team Charter completo puede consultarse [aquí](./Team%20Charter).
+El Team Charter completo puede consultarse [aquí](./P0_Team-Charter).
 
 ---
 
