@@ -14,11 +14,10 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 
 ### P1 - Planificación del proyecto
 - [Empresa de Desarrollo Software](./P1_Definición-de-la-Empresa-de-Desarrollo-Software)
-- [Equipo de Trabajo](./Equipo-de-Trabajo)
-- [Team Charter](./Team-Charter)
-- [Identificación del Modelo del Proceso de Desarrollo](./Identificación-del-Modelo-del-Proceso-de-Desarrollo)
+- [Definición del Producto](./P1_Definición-del-Producto)
+- [Definición del Equipo de Trabajo](./P1_Definición-del-Equipo-de-Trabajo)
+- [Identificación del Modelo del Proceso de Desarrollo](./P1_Identificación-del-Modelo-del-Proceso-de-Desarrollo)
 - [Definición del Proceso de Desarrollo](./Definición-del-Proceso-de-Desarrollo)
-- [Definición del Producto](./Definición-del-Producto)
 - [Documentación de Requisitos](./Documentación-de-Requisitos)
 
 ### Actas de reunión
