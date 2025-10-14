@@ -86,45 +86,28 @@ Los requisitos se expresan de manera granular y verificable, siguiendo el format
 
 ## Diagrama de dependencias entre requisitos
 ```mermaid
-graph TB
-    Registro[Registro]
-    Login[Login]
-    PerfilArtistico[Perfil Artístico]
-    SubirCanciones[Subir Canciones]
-    Albumes[Álbumes]
-    Reproducir[Reproducir]
-    Favoritos[Favoritos]
-    Valoraciones[Valoraciones]
-    Recomendaciones[Recomendaciones]
-    Estadisticas[Estadísticas]
-    Compras[Compras]
-    Seguridad[Seguridad]
+graph TD;
+    RF-01[Registro]-->RNF-02[Seguridad];
+    RF-02[Login]-->RF-01;
+    RF-05[Perfil Artístico]-->RF-02;
+    RF-06[Subir Canciones]-->RF-05;
+    RF-07[Álbumes]-->RF-06;
+    RF-11[Reproducir]-->RF-02;
+    RF-12[Favoritos]-->RF-11;
+    RF-13[Valoraciones]-->RF-11;
+    RF-15[Recomendaciones]-->RF-13;
+    RF-18[Compras]-->RF-02;
+    RF-17[Estadísticas]-->RF-13;
     
-    Seguridad --> Registro
-    Registro --> Login
-    Login --> PerfilArtistico
-    Login --> Reproducir
-    Login --> Compras
-    PerfilArtistico --> SubirCanciones
-    SubirCanciones --> Albumes
-    Reproducir --> Favoritos
-    Reproducir --> Valoraciones
-    Favoritos --> Recomendaciones
-    Valoraciones --> Recomendaciones
-    Valoraciones --> Estadisticas
+    classDef azulMuyOscuro fill:#0c1844,stroke:#000,color:#fff,stroke-width:3px;
+    classDef azulOscuro fill:#1e3a8a,stroke:#0c1844,color:#fff,stroke-width:2px;
+    classDef azulMedio fill:#3b82f6,stroke:#1e40af,color:#fff,stroke-width:2px;
+    classDef azulClaro fill:#93c5fd,stroke:#3b82f6,color:#000,stroke-width:2px;
     
-    style Registro fill:#1a2332
-    style Login fill:#1a2332
-    style PerfilArtistico fill:#1a5a7a
-    style SubirCanciones fill:#1a5a7a
-    style Albumes fill:#1e3a8a
-    style Reproducir fill:#4169e1
-    style Favoritos fill:#4a90e2
-    style Valoraciones fill:#4a90e2
-    style Recomendaciones fill:#5b9bd5
-    style Estadisticas fill:#3b82f6
-    style Compras fill:#7eb3dd
-    style Seguridad fill:#5b9bd5
+    class RF-01,RF-02 azulMuyOscuro;
+    class RF-05,RF-06,RF-07,RF-17 azulOscuro;
+    class RF-11,RF-12,RF-13,RF-15 azulMedio;
+    class RF-18,RNF-02 azulClaro;
 ```
 
 ---
