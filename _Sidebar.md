@@ -15,5 +15,5 @@
 - [Planificación del Proyecto](./P1_Planificación-del-Proyecto)
 - [Cálculo del Coste del Proyecto](./P1_Cálculo-del-Coste-del-Proyecto)
 
-### 📝 Actas
+### 📝 Actas de reunión
 - [Actas de reunión](./Actas-de-Reunión)
