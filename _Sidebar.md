@@ -1,4 +1,5 @@
-<img width="300" height="50" alt="Proyecto nuevo" src="https://github.com/user-attachments/assets/ea862971-b50b-49a6-af91-e3672343bf12" />
+
+<img width="300" height="50" alt="wiki" src="https://github.com/user-attachments/assets/3a0ff256-2ab5-4cd6-8b7e-8c5158eadbf9" />
 
 ### 🧩 P0 - Fase Inicial
 - [Team Charter](./P0_Team-Charter)
