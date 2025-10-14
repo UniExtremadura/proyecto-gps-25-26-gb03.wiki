@@ -12,6 +12,10 @@ A lo largo de la wiki se documenta todo el ciclo del proyecto: planificación, a
 
 ## Índice
 
+### P0 - Fase inicial
+
+- [Team Charter](./P0_Team-Charter)
+
 ### P1 - Planificación
 
 - [Empresa de Desarrollo Software](./P1_Definición-de-la-Empresa-de-Desarrollo-Software)
