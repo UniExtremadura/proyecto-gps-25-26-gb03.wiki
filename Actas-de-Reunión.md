@@ -118,3 +118,56 @@
 **Fecha:** 15/10/2025  
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+---
+
+# Acta de Reunión 15 Octubre
+
+**Fecha:** 15/10/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+**Asistentes:**  
+- Eugenia Andújar Sánchez
+- Miguel Ángel Campón Iglesias
+- José María Gordillo Gragera
+- César Sánchez Montes
+- Alberto Simón Fernández de la Mela 
+
+
+
+### Orden del Día
+
+1. Revisión de tareas de la práctica anterior.  
+2. Uso de Jira.  
+3. Planificación y asignación de tareas.  
+
+
+
+### Desarrollo de la Reunión
+
+1. **Revisión de tareas:** Se revisó el trabajo realizado con el profesor de la asignatura para evaluar el trabajo realizado y corregir errores.
+2. **Uso de Jira:** Se introdujo la nueva herramienta Jira y se realizó una serie de pruebas con la misma.
+3. **Planificación:** Se definieron las próximas actividades y responsables de cada actividad tanto en Project Libre como en Jira.
+
+
+
+### Acuerdos y Tareas pendientes
+
+| Tarea                                                                 | Responsable     | Fecha límite   | Estado      |
+|-----------------------------------------------------------------------|------------------|------------------|-------------|
+| Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 15/10/2025       | Completado  |
+| Corrección del proyecto de ProjectLibre. Realización del proyecto por Épicas | César            | 15/10/2025       | En progreso |
+| Corrección del proyecto de ProjectLibre. Realización del proyecto por Sprints | Miguel Ángel     | 15/10/2025       | En progreso |
+| Realización del Sprint 1 de ProjectLibre en Jira                      | Eugenia          | 15/10/2025       | Pendiente   |
+| Realización del Sprint 2 de ProjectLibre en Jira                      | José María       | 15/10/2025       | Pendiente   |
+| Realización del Sprint 3 de ProjectLibre en Jira                      | Alberto          | 15/10/2025       | Pendiente   |
+
+
+
+### Próxima Reunión
+
+**Fecha:** 22/10/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
