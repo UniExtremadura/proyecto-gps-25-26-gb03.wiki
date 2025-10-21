@@ -157,12 +157,12 @@
 
 | Tarea                                                                 | Responsable     | Fecha límite   | Estado      |
 |-----------------------------------------------------------------------|------------------|------------------|-------------|
-| Documentar el reparto de tareas y esfuerzo estimado por miembro       | Alberto          | 15/10/2025       | Completado  |
-| Corrección del proyecto de ProjectLibre. Realización del proyecto por Épicas | César            | 15/10/2025       | En progreso |
-| Corrección del proyecto de ProjectLibre. Realización del proyecto por Sprints | Miguel Ángel     | 15/10/2025       | En progreso |
-| Realización del Sprint 1 de ProjectLibre en Jira                      | Eugenia          | 15/10/2025       | Pendiente   |
-| Realización del Sprint 2 de ProjectLibre en Jira                      | José María       | 15/10/2025       | Pendiente   |
-| Realización del Sprint 3 de ProjectLibre en Jira                      | Alberto          | 15/10/2025       | Pendiente   |
+| Documentar el reparto de tareas y esfuerzo estimado por miembro       | José María          | 15/10/2025       | Completado  |
+| Corrección del proyecto de ProjectLibre. Realización del proyecto por Épicas | César            | 17/10/2025       | En progreso |
+| Corrección del proyecto de ProjectLibre. Realización del proyecto por Sprints | Miguel Ángel     | 17/10/2025       | En progreso |
+| Realización del Sprint 1 de ProjectLibre en Jira                      | Eugenia          | 19/10/2025       | Pendiente   |
+| Realización del Sprint 2 de ProjectLibre en Jira                      | José María       | 19/10/2025       | Pendiente   |
+| Realización del Sprint 3 de ProjectLibre en Jira                      | Alberto          | 19/10/2025       | Pendiente   |
 
 
 
