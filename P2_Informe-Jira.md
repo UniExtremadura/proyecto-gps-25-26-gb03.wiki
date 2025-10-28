@@ -1,5 +1,5 @@
 ## Introducción
-Este informe documenta el proceso de configuración y gestión del proyecto GPS en JIRA, detallando las estrategias de conversión desde la planificación inicial, la asignación de tareas al equipo y el análisis de los informes generados por la herramienta.  
+Este informe documenta el proceso de configuración y gestión del proyecto ONDRA del grupo GB03 de GPS en JIRA, detallando las estrategias de conversión desde la planificación inicial, la asignación de tareas al equipo y el análisis de los informes generados por la herramienta.  
 
 El objetivo es proporcionar una visión completa del estado actual del proyecto, las decisiones tomadas durante la planificación y las áreas que requieren atención para garantizar el éxito del desarrollo.
 
