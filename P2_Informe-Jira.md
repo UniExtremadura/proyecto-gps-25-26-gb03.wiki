@@ -78,6 +78,8 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 - **Sprint 1:** 29 de octubre – 5 de noviembre, 70 horas, enfocado en gestión inicial, planificación detallada y análisis de requisitos.  
 
 <div align="center">
+![Uploading Captura de pantalla 2025-10-29 002440.jpg…]()
+
   <img width="356" height="549" alt="backlog sprint1" src="https://github.com/user-attachments/assets/4184e4a2-4afc-4af6-8119-189e3f36aacf" />
 </div>
 
