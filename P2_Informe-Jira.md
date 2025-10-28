@@ -1,7 +1,7 @@
 ## Introducción
-Este informe documenta el proceso de configuración y gestión del proyecto ONDRA del grupo GB03 de GPS en JIRA, detallando las estrategias de conversión desde la planificación inicial, la asignación de tareas al equipo y el análisis de los informes generados por la herramienta.  
+Este informe documenta la configuración y gestión del proyecto **ONDRA** del grupo **GB03 de GPS** en **JIRA**, una plataforma ágil para la planificación y coordinación del trabajo en equipo. El proyecto se basa en un sistema de **microservicios** organizado en **siete épicas** y desarrollado mediante la metodología **Scrum** en **tres sprints** del **29 de octubre al 18 de noviembre de 2025**.  
 
-El objetivo es proporcionar una visión completa del estado actual del proyecto, las decisiones tomadas durante la planificación y las áreas que requieren atención para garantizar el éxito del desarrollo.
+Se detalla la creación de la **organización y proyecto GB03-GPS25**, junto con la estructura formada por las épicas **EP-01 a EP-07**, que abarcan desde la **gestión del proyecto** hasta la **documentación y despliegue**. El objetivo es ofrecer una visión general de la planificación, estructura y decisiones clave que sustentan el desarrollo del sistema **ONDRA**.
 
 ---
 
