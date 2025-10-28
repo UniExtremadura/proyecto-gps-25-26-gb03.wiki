@@ -98,6 +98,7 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 ### Estado General del Proyecto
 
 <p align="center">
+![Captura de pantalla 2025-10-29 002847](https://github.com/user-attachments/assets/1dab86df-2054-453e-ad1e-ab4178ee95ee)
   <img width="934" height="64" alt="resumen" src="https://github.com/user-attachments/assets/7addb7e1-ec05-4234-b846-83c84955e9d3" />
 </p>
 
