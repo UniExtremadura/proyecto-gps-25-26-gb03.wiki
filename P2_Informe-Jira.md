@@ -12,7 +12,7 @@ Se ha configurado el entorno de trabajo en JIRA siguiendo las especificaciones d
 
 - La organización se ha denominado **GB03-GPS25**.  
 - Dentro de ella se ha creado el proyecto **GB03-GPS25**, utilizando la metodología **Scrum**.  
-- Se planificaron **3 sprints** para cubrir el período completo de desarrollo desde el **28 de octubre hasta el 18 de noviembre de 2025**.
+- Se planificaron **3 sprints** para cubrir el período completo de desarrollo desde el **29 de octubre hasta el 18 de noviembre de 2025**.
 
 ### Estructura del Proyecto
 El proyecto se ha estructurado en **7 épicas principales** que representan las diferentes fases y componentes del desarrollo del sistema de microservicios. Estas épicas son:
@@ -29,8 +29,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 
 <br>
 
-<img width="1258" height="321" alt="feff" src="https://github.com/user-attachments/assets/dceb8ce4-7704-4458-a2a3-d55ff80af7cb" />
-
+<img width="1258" height="321" alt="feff" src="https://github.com/user-attachments/assets/dceb8ce4-7704-4458-a2a3-d55ff80af7cb" />  
 
 
 Como se puede observar en la imagen anterior, la distribución temporal de las épicas a lo largo de los tres sprints muestra una planificación coherente con el desarrollo incremental.  
