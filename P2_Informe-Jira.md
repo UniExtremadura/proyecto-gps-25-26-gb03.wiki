@@ -97,19 +97,16 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 ## Análisis de Informes de JIRA
 ### Estado General del Proyecto
 
-<p align="center">
 ![Captura de pantalla 2025-10-29 002847](https://github.com/user-attachments/assets/1dab86df-2054-453e-ad1e-ab4178ee95ee)
-  <img width="934" height="64" alt="resumen" src="https://github.com/user-attachments/assets/7addb7e1-ec05-4234-b846-83c84955e9d3" />
-</p>
 
 Durante la última semana:
 
 - No se han finalizado tareas, normal para la fase inicial de planificación.
-- **134 tareas actualizadas** indican trabajo activo en definición y refinamiento de tareas.
-- **40 tareas creadas recientemente** muestran evolución continua del backlog.
+- **83 tareas actualizadas** indican trabajo activo en definición y refinamiento de tareas.
+- **0 tareas creadas recientemente** muestran evolución continua del backlog.
 
 Actualmente, **158 tareas** están en estado **"To Do"** (100% del trabajo planificado).  
-**19 tareas vencen en los próximos 7 días**, lo que requiere atención durante el kickoff del Sprint 1 para validar fechas y prerequisitos.
+**33 tareas vencen en los próximos 7 días**, lo que requiere atención durante el kickoff del Sprint 1 para validar fechas y prerequisitos.
 
 <p align="center">
   <img width="463" height="268" alt="dedr" src="https://github.com/user-attachments/assets/bf674ab9-defc-473d-91c2-eb213329d534" />
