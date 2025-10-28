@@ -89,3 +89,103 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 </div>
 
 ---
+
+## Estado Actual del Proyecto y Análisis de Backlog
+
+El equipo está trabajando activamente en detallar las descripciones, ajustar estimaciones, establecer dependencias y organizar el backlog. Las 40 tareas creadas recientemente demuestran que la planificación continúa evolucionando, con nuevas tareas identificadas a medida que el equipo profundiza en los detalles del sistema a construir.
+
+<div align="center">
+  <img src="URL_DE_LA_IMAGEN_ESTADO_GENERAL" alt="Estado General del Proyecto" />
+</div>
+
+La visualización del estado general de las actividades confirma que las **158 tareas del proyecto** están actualmente en estado **"To Do"**, representando el 100% del trabajo planificado.  
+
+---
+
+## Distribución de Tipos de Trabajo
+
+<div align="center">
+  <img src="URL_DE_LA_IMAGEN_TIPOS_TRABAJO" alt="Distribución de Tipos de Trabajo" />
+</div>
+
+El análisis de la distribución por tipos de trabajo revela que:  
+
+- Las **subtareas** representan el **73% del trabajo total**, indicando un desglose detallado que facilita seguimiento, estimaciones precisas y detección temprana de impedimentos.  
+- Las **historias de usuario** representan el **13% del trabajo**, actuando como contenedores lógicos para subtareas relacionadas y manteniendo visible la perspectiva de valor para el usuario.  
+- Los **requisitos, épicas y tareas de calidad** tienen proporciones menores, reflejando su naturaleza más escasa pero fundamental.
+
+Esta distribución muestra un proyecto bien estructurado con múltiples niveles de organización, desde visión estratégica hasta actividades operacionales diarias.
+
+---
+
+## Priorización de Actividades
+
+<div align="center">
+  <img src="URL_DE_LA_IMAGEN_PRIORIDADES" alt="Priorización de Actividades" />
+</div>
+
+- La mayoría de actividades (**~130**, 82%) tiene prioridad **Medium**, coherente con la fase inicial de planificación.  
+- Prioridad **Highest** (~10 tareas, 6%) y **High** (~8 tareas, 5%) representan el **11%** del trabajo, enfocadas en elementos críticos del Sprint 1.  
+- Prioridades **Low y Lowest** representan mejoras opcionales o documentación complementaria, asegurando foco en el trabajo esencial.
+
+---
+
+## Observaciones sobre los Sprints
+
+- Todos los sprints muestran **"Sin promedio"** en la métrica de compromiso, esperado para un proyecto inicial sin histórico.  
+- Ningún sprint tiene definido un **objetivo específico**, lo cual debe resolverse antes del inicio para proporcionar foco y dirección.  
+- Las **horas recomendadas** aparecen como "Aún no disponible" debido a falta de histórico de velocidad.  
+- La **distribución temporal** refleja un flujo lógico: Sprint 1 (base y análisis), Sprint 2 (pico de desarrollo) y Sprint 3 (integración y testing).  
+
+---
+
+## Alertas y Seguimiento
+
+- **EP-03 (Microservicio de Usuarios, Sprint 2):** riesgo de retrasos por dependencias o complejidad técnica; requiere monitoreo cercano y posibles ajustes de recursos.  
+- **EP-05 (Microservicio de Recomendaciones, Sprint 3):** riesgo menor pero crítico para final del proyecto; requiere plan de contingencia y priorización de funcionalidades esenciales.  
+
+Estas alertas subrayan la necesidad de revisiones regulares del progreso real versus planificado.
+
+---
+
+## Conclusiones
+
+### Fortalezas de la Planificación
+- Estructura clara y jerárquica (épicas, historias, subtareas).  
+- Nivel de desglose detallado (73% subtareas).  
+- Carga de trabajo equilibrada y trazabilidad completa.  
+- Flexibilidad en sprints y organización del trabajo.
+
+### Áreas de Mejora Identificadas
+- Definir **objetivos SMART** para cada sprint.  
+- Revisar y calibrar estimaciones de EP-03 y EP-05.  
+- Establecer velocidad del equipo en Sprint 1.  
+- Completar asignación de tareas faltantes (ej. José María Gordillo).  
+- Definir KPIs y métricas de seguimiento.
+
+### Riesgos Identificados y Estrategias de Mitigación
+- Desviación en estimaciones → revisión semanal y replanificación ágil.  
+- Dependencias bloqueantes → identificar rutas críticas y monitorear daily standups.  
+- Sobrecarga en Sprint 2 → monitoreo diario y reasignación de tareas si necesario.  
+- Falta de tiempo para testing → integración de testing desde Sprint 1.  
+- 19 tareas con vencimiento próximo → acción inmediata en kickoff Sprint 1.
+
+### Próximos Pasos
+- **Inmediato:** kickoff Sprint 1, definir objetivos SMART, validar estimaciones, establecer daily standups.  
+- **Corto plazo (Sprint 1):** ejecución disciplinada, registrar tiempo real vs estimado, realizar retrospectiva.  
+- **Medio plazo (Sprints 2 y 3):** aplicar lecciones aprendidas, optimizar flujo de trabajo, preparar documentación final.
+
+---
+
+## Referencias y Métricas Clave
+- Documentación oficial JIRA: [https://support.atlassian.com/jira/](https://support.atlassian.com/jira/)  
+- Guía Scrum: [https://scrumguides.org/](https://scrumguides.org/)  
+- Planificación inicial del proyecto (Práctica 1)  
+- Actas de reuniones del equipo  
+
+**Métricas clave:**  
+- Duración total: 6 semanas (28/10 – 6/12)  
+- 3 sprints, total **206 horas**, promedio 68.67 h/sprint  
+- **158 actividades** bajo 7 épicas, distribuidas en 5 miembros  
+- **73% del trabajo en subtareas** → alto nivel de detalle para seguimiento efectivo
+
