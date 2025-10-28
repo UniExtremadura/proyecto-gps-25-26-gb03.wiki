@@ -136,13 +136,11 @@
 - Alberto Simón Fernández de la Mela 
 
 
-
 ### Orden del Día
 
 1. Revisión de tareas de la práctica anterior.  
 2. Uso de Jira.  
 3. Planificación y asignación de tareas.  
-
 
 
 ### Desarrollo de la Reunión
@@ -169,5 +167,74 @@
 ### Próxima Reunión
 
 **Fecha:** 22/10/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+---
+
+# Acta de Reunión 22 Octubre
+
+**Fecha:** 22/10/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+**Asistentes:**  
+- Eugenia Andújar Sánchez
+- Miguel Ángel Campón Iglesias
+- José María Gordillo Gragera
+- César Sánchez Montes
+- Alberto Simón Fernández de la Mela 
+
+
+
+### Orden del Día
+
+1. Revisión de tareas de la práctica anterior.  
+2. Introducción a GIT: Ramas y flujo de trabajo.  
+3. Práctica con ramas: creación, commits y eliminación.  
+4. Integración de ramas mediante merge.  
+5. Commits atómicos y squash.  
+6. Planificación y asignación de tareas.  
+
+
+
+### Desarrollo de la Reunión
+
+1. **Revisión de tareas:** Se comprobó el estado de las tareas pendientes relacionadas con la implementación de los sprints en Jira.
+
+2. **Introducción a GIT - Ramas y flujo de trabajo:** El profesor impartió una sesión teórico-práctica sobre el uso de ramas en GIT, explicando los comandos básicos (`git branch`, `git checkout`) y las diferencias entre `reset` y `revert`.
+
+3. **Práctica con ramas:** El equipo realizó ejercicios prácticos:
+   - Creación de una rama (`branch_commits`)
+   - Realización de commits en la rama
+   - Eliminación de commits con `reset --hard` y `revert`
+
+4. **Integración de ramas mediante merge:** Se practicó la integración de cambios utilizando:
+   - Merge estándar
+   - Merge con `--no-ff` (no fast-forward)
+   - Se explicó la importancia de mantener un historial limpio
+
+5. **Commits atómicos y squash:** Se trabajó el concepto de commits atómicos y se realizó un ejercicio de squash utilizando `git rebase -i` para unificar varios commits en uno solo.
+
+6. **Planificación:** Se establecieron las próximas actividades a realizar relacionadas con la finalización de la configuración del repositorio y la práctica de workflows.
+
+
+
+### Acuerdos y Tareas Pendientes
+
+| Tarea                                                        | Responsable     | Fecha límite  | Estado       |
+|--------------------------------------------------------------|----------------|---------------|-------------|
+| Realización del Sprint 1 de ProjectLibre en Jira            | Eugenia        | 28/10/2025    | En progreso |
+| Realización del Sprint 2 de ProjectLibre en Jira            | José María     | 28/10/2025    | En progreso |
+| Realización del Sprint 3 de ProjectLibre en Jira            | Alberto        | 28/10/2025    | En progreso |
+| Documentar la presente acta                                  | César          | 28/10/2025    | En progreso |
+| Revisar informes en Jira y añadirlos a la wiki de GitHub     | Miguel Ángel   | 28/10/2025    | En progreso |
+
+
+
+### Próxima Reunión
+
+**Fecha:** 29/10/2025  
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
