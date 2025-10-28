@@ -31,6 +31,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 
 <img width="1258" height="321" alt="feff" src="https://github.com/user-attachments/assets/dceb8ce4-7704-4458-a2a3-d55ff80af7cb" />  
 
+&nbsp;
 
 Como se puede observar en la imagen anterior, la distribución temporal de las épicas a lo largo de los tres sprints muestra una planificación coherente con el desarrollo incremental.  
 
