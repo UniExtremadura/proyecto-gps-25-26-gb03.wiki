@@ -30,8 +30,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 7. **EP-07:** Documentación y Despliegue  
 
 ### Distribución Temporal de las Épicas
-
-![Distribución Épicas](https://github.com/user-attachments/assets/dceb8ce4-7704-4458-a2a3-d55ff80af7cb)
+![Captura de pantalla 2025-10-29 002440](https://github.com/user-attachments/assets/664b6521-aea9-4c87-a83c-ec42ee69485c)
 
 Como se puede observar en la imagen anterior, la distribución temporal de las épicas a lo largo de los tres sprints muestra una planificación coherente con el desarrollo incremental.  
 
@@ -78,8 +77,6 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 - **Sprint 1:** 29 de octubre – 5 de noviembre, 70 horas, enfocado en gestión inicial, planificación detallada y análisis de requisitos.  
 
 <div align="center">
-![Uploading Captura de pantalla 2025-10-29 002440.jpg…]()
-
   <img width="356" height="549" alt="backlog sprint1" src="https://github.com/user-attachments/assets/4184e4a2-4afc-4af6-8119-189e3f36aacf" />
 </div>
 
