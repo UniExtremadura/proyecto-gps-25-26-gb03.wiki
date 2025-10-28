@@ -90,25 +90,12 @@ La planificación del proyecto se ha estructurado en **tres sprints** de aproxim
 
 ---
 
-## Asignación de Tareas al Equipo
-
-<img width="446" height="252" alt="carga trabajo" src="https://github.com/user-attachments/assets/3d9081cd-b7ef-42b4-9256-8c87c2acc21e" />
-
-El análisis de la distribución de la carga de trabajo revela un balance notable en la asignación de responsabilidades entre los miembros del equipo:
-
-- **Miguel Ángel:** 18% de la carga total
-- **Alberto Simón:** 16%
-- **César Sánchez:** 15%
-- **Eugenia Andújar:** 15%
-- **José María Gordillo:** 10%
-
----
-
 ## Análisis de Informes de JIRA
-
 ### Estado General del Proyecto
 
-<img width="934" height="64" alt="resumen" src="https://github.com/user-attachments/assets/7addb7e1-ec05-4234-b846-83c84955e9d3" />
+<p align="center">
+  <img width="934" height="64" alt="resumen" src="https://github.com/user-attachments/assets/7addb7e1-ec05-4234-b846-83c84955e9d3" />
+</p>
 
 Durante la última semana:
 
@@ -119,12 +106,15 @@ Durante la última semana:
 Actualmente, **158 tareas** están en estado **"To Do"** (100% del trabajo planificado).  
 **19 tareas vencen en los próximos 7 días**, lo que requiere atención durante el kickoff del Sprint 1 para validar fechas y prerequisitos.
 
-<img width="463" height="268" alt="dedr" src="https://github.com/user-attachments/assets/bf674ab9-defc-473d-91c2-eb213329d534" />
-
+<p align="center">
+  <img width="463" height="268" alt="dedr" src="https://github.com/user-attachments/assets/bf674ab9-defc-473d-91c2-eb213329d534" />
+</p>
 
 ### Distribución de Tipos de Trabajo
 
-<img width="448" height="257" alt="tipos trabajo" src="https://github.com/user-attachments/assets/913d384d-d926-4782-9747-42eba8531f8b" />
+<p align="center">
+  <img width="448" height="257" alt="tipos trabajo" src="https://github.com/user-attachments/assets/913d384d-d926-4782-9747-42eba8531f8b" />
+</p>
 
 - **Subtareas:** 73% del total, reflejando un desglose detallado del trabajo.
 - **Historias de usuario:** 13%, agrupando subtareas y manteniendo enfoque en el valor de negocio.
@@ -134,7 +124,9 @@ Este desglose permite seguimiento granular, mejor gestión diaria y detección t
 
 ### Priorización de Actividades
 
-<img width="447" height="252" alt="adadsdsd" src="https://github.com/user-attachments/assets/80839168-ff75-4025-8184-8b146d890b69" />
+<p align="center">
+  <img width="447" height="252" alt="adadsdsd" src="https://github.com/user-attachments/assets/80839168-ff75-4025-8184-8b146d890b69" />
+</p>
 
 - **Medium:** 82% del total (≈130 tareas), apropiado para fase inicial.
 - **Highest:** 6% (≈10 tareas)
