@@ -25,7 +25,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 6. **EP-06:** Integración y Testing  
 7. **EP-07:** Documentación y Despliegue  
 
-#### Distribución Temporal de las Épicas
+### Distribución Temporal de las Épicas
 
 ![Distribución Épicas](https://github.com/user-attachments/assets/dceb8ce4-7704-4458-a2a3-d55ff80af7cb)
 
