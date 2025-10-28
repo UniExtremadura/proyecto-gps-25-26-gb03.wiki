@@ -15,5 +15,9 @@
 - [Planificación del Proyecto](./P1_Planificación-del-Proyecto)
 - [Cálculo del Coste del Proyecto](./P1_Cálculo-del-Coste-del-Proyecto)
 
+### 📊 P2 - Jira
+- [Informe de Jira](./P2_Informe-Jira)
+
+
 ### 📝 Actas de reunión
 - [Actas de reunión](./Actas-de-Reunión)
