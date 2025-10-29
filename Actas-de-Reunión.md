@@ -143,14 +143,14 @@ Se definieron las próximas actividades y responsables de cada actividad tanto e
 
 ### Acuerdos y Tareas pendientes
 
-| Tarea                                                                           | Responsable    | Fecha límite   | Estado        |
-|---------------------------------------------------------------------------------|----------------|----------------|---------------|
-| Documentar el reparto de tareas y esfuerzo estimado por miembro                 | José María     | 15/10/2025     | Completado    |
-| Corrección del proyecto de ProjectLibre. Realización del proyecto por Épicas    | César          | 17/10/2025     | En progreso   |
-| Corrección del proyecto de ProjectLibre. Realización del proyecto por Sprints   | Miguel Ángel   | 17/10/2025     | En progreso   |
-| Realización del Sprint 1 de ProjectLibre en Jira                                | Eugenia        | 19/10/2025     | Completado    |
-| Realización del Sprint 2 de ProjectLibre en Jira                                | José María     | 19/10/2025     | Completado    |
-| Realización del Sprint 3 de ProjectLibre en Jira                                | Alberto        | 19/10/2025     | Completado    |
+| Tarea                                                             | Responsable    | Fecha límite   | Estado        |
+|-------------------------------------------------------------------|----------------|----------------|---------------|
+| Documentar el reparto de tareas y esfuerzo estimado por miembro   | José María     | 15/10/2025     | Completado    |
+| Corrección del proyecto de ProjectLibre realizado por Épicas      | César          | 17/10/2025     | En progreso   |
+| Corrección del proyecto de ProjectLibre realizado por Sprints     | Miguel Ángel   | 17/10/2025     | En progreso   |
+| Realización del Sprint 1 de ProjectLibre en Jira                  | Eugenia        | 19/10/2025     | Completado    |
+| Realización del Sprint 2 de ProjectLibre en Jira                  | José María     | 19/10/2025     | Completado    |
+| Realización del Sprint 3 de ProjectLibre en Jira                  | Alberto        | 19/10/2025     | Completado    |
 
 ### Próxima Reunión
 
