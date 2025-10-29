@@ -26,24 +26,19 @@
 ### Desarrollo de la Reunión
 
 1. **Cálculo del esfuerzo del equipo:**
-Se evaluaron las capacidades y disponibilidad de cada miembro del equipo para distribuir adecuadamente las tareas según su rol y coste/hora.  
-**Responsable:** Alberto  
+Se evaluaron las capacidades y disponibilidad de cada miembro del equipo para distribuir adecuadamente las tareas según su rol y coste/hora.
 
 2. **Priorización de los requisitos:**
-Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.  
-**Responsable:** César  
+Se revisó el backlog inicial y se aplicaron criterios de valor para el cliente, complejidad técnica y dependencia entre funcionalidades.
 
 3. **Estimación de los requisitos:**
-Se utilizaron técnicas de estimación ágil para asignar puntos de historia a cada requisito priorizado.  
-**Responsable:** Miguel Ángel  
+Se utilizaron técnicas de estimación ágil para asignar puntos de historia a cada requisito priorizado.
 
 4. **Estimación del proyecto:**
-A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.  
-**Responsable:** José María  
+A partir de las estimaciones individuales de requisitos, se calculó la duración total del proyecto considerando la velocidad del equipo.
 
 5. **Cálculo del coste del proyecto:**
-Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.  
-**Responsable:** Eugenia  
+Se sumaron las horas estimadas por rol y su correspondiente coste/hora para obtener una primera aproximación del coste total.
 
 ### Acuerdos y Tareas pendientes
 
