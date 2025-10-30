@@ -126,9 +126,8 @@ Este desglose permite seguimiento granular, mejor gestión diaria y detección t
 
 ### Priorización de Actividades
 
-<p align="center">
-  <img width="447" height="252" alt="adadsdsd" src="https://github.com/user-attachments/assets/80839168-ff75-4025-8184-8b146d890b69" />
-</p>
+![Captura de pantalla 2025-10-30 121355](https://github.com/user-attachments/assets/315be085-0312-4b84-b52b-9b67c22d4fa3)
+
 
 - **Medium:** 82% del total (≈130 tareas), apropiado para fase inicial.
 - **Highest:** 6% (≈10 tareas)
