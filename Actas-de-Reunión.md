@@ -286,3 +286,79 @@ El equipo se comprometió a mantener la trazabilidad completa entre JIRA, GitHub
 **Fecha:** 05/11/2025  
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+# Acta de Reunión 5 Noviembre
+
+**Fecha:** 05/11/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30 
+**Lugar / Plataforma:** [Online]
+
+---
+
+### **Asistentes**
+
+- Eugenia Andújar Sánchez  
+- Miguel Ángel Campón Iglesias  
+- José María Gordillo Gragera  
+- César Sánchez Montes  
+- Alberto Simón Fernández de la Mela  
+
+---
+
+### **Orden del Día**
+
+1. Seguimiento de tareas pendientes del acta anterior.  
+2. Verificación de la protección de ramas en GitHub.  
+3. Sincronización entre JIRA y los primeros *commits* realizados.  
+4. Revisión del avance general del Sprint.  
+5. Coordinación de las próximas acciones del equipo.  
+
+---
+
+### **Desarrollo de la Reunión**
+
+#### **Modalidad de la reunión**
+Debido a las inclemencias meteorológicas, la sesión no se realizó de forma presencial en el Pabellón de Informática, sino de manera online..
+
+#### **Seguimiento de tareas**
+Cada miembro informó del estado de su tarea asignada en el acta del 29/10/2025.  
+Se confirmó que las tareas de vinculación entre JIRA y GitHub están en marcha.
+
+#### **Avance del repositorio**
+Se revisaron los primeros *commits* realizados sobre las ramas correspondientes a historias de usuario, verificando la correcta aplicación del flujo de trabajo **GITFLOW**.
+
+#### **Protección de ramas**
+Se comprobó la configuración de protección de las ramas `develop` y `main` en GitHub.  
+José María informó que la configuración está en proceso y quedará completada durante la semana.
+
+#### **Sincronización JIRA–GIT**
+Se analizó el progreso en la vinculación de *commits* con tareas y subtareas en JIRA.  
+Se acordó mantener la trazabilidad y actualizar los comentarios de JIRA tras cada integración.
+
+#### **Próximos pasos**
+El equipo continuará realizando *commits* según las historias de usuario del Sprint   
+y validará el flujo de integración continua en la próxima sesión.
+
+---
+
+### **Acuerdos y Tareas Pendientes**
+
+| Tarea                                                             | Responsable    | Fecha límite   | Estado        |
+|-------------------------------------------------------------------|----------------|----------------|---------------|
+| Empezar a hacer los commits asignados                             | Eugenia        | 05/11/2025     | En progreso   |
+| Empezar a hacer los commits asignados                             | José María     | 07/11/2025     | En progreso   |
+| Empezar a hacer los commits asignados                             | Miguel Ángel   | 07/11/2025     | En progreso   |
+| Completar configuración de ramas y                                | César          | 05/11/2025     | En progreso   |
+| empezar a hacer los commits asignados                                                                               |
+| Empezar a hacer los commits asignados                             | Alberto        | 05/11/2025     | Pendiente     |
+
+---
+
+### **Próxima Reunión**
+
+**Fecha:** 07/11/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+---
