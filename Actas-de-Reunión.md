@@ -347,10 +347,10 @@ y validará el flujo de integración continua en la próxima sesión.
 | Tarea                                                             | Responsable    | Fecha límite   | Estado        |
 |-------------------------------------------------------------------|----------------|----------------|---------------|
 | Empezar a hacer los commits asignados                             | Eugenia        | 05/11/2025     | En progreso   |
-| Empezar a hacer los commits asignados                             | José María     | 07/11/2025     | En progreso   |
+| Empezar a hacer los commits asignados                             | José María     | 05/11/2025     | En progreso   |
 | Empezar a hacer los commits asignados                             | Miguel Ángel   | 07/11/2025     | En progreso   |
 | Completar configuración de ramas y empezar a hacer los commits asignados      | César          | 05/11/2025     | En progreso   |
-| Empezar a hacer los commits asignados                             | Alberto        | 05/11/2025     | Pendiente     |
+| Empezar a hacer los commits asignados                             | Alberto        | 05/11/2025     | En progreso     |
 
 ---
 
