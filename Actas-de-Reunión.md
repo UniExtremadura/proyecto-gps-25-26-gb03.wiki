@@ -349,8 +349,7 @@ y validará el flujo de integración continua en la próxima sesión.
 | Empezar a hacer los commits asignados                             | Eugenia        | 05/11/2025     | En progreso   |
 | Empezar a hacer los commits asignados                             | José María     | 07/11/2025     | En progreso   |
 | Empezar a hacer los commits asignados                             | Miguel Ángel   | 07/11/2025     | En progreso   |
-| Completar configuración de ramas y                                | César          | 05/11/2025     | En progreso   |
-| empezar a hacer los commits asignados                                                                               |
+| Completar configuración de ramas y empezar a hacer los commits asignados      | César          | 05/11/2025     | En progreso   |
 | Empezar a hacer los commits asignados                             | Alberto        | 05/11/2025     | Pendiente     |
 
 ---
