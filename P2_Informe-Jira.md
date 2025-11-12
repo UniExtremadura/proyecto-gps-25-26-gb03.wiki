@@ -34,7 +34,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 
 Como se puede observar en la imagen anterior, la distribución temporal de las épicas a lo largo de los tres sprints muestra una planificación coherente con el desarrollo incremental.  
 
-- Algunas épicas como la **gestión del proyecto (EP-01)**, el **microservicio de contenidos (EP-04)** y la **integración y testing (EP-06)** se extienden a lo largo de múltiples sprints, dado que representan actividades transversales o que requieren continuidad.  
+- Algunas épicas como la **gestión del proyecto (EP-01)**, la **planificación y análisis (EP-02)**, el **microservicio de contenidos (EP-04)** y la **integración y testing (EP-06)** se extienden a lo largo de múltiples sprints, dado que representan actividades transversales o que requieren continuidad.  
 - Por el contrario, otras épicas están más concentradas en períodos específicos, permitiendo un **foco intenso en su desarrollo**.
 
 ---
