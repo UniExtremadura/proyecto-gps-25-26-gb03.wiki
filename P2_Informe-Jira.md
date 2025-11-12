@@ -30,7 +30,7 @@ El proyecto se ha estructurado en **7 épicas principales** que representan las 
 7. **EP-07:** Documentación y Despliegue  
 
 ### Distribución Temporal de las Épicas
-<img width="1814" height="494" alt="Captura de pantalla 2025-11-12 161654" src="https://github.com/user-attachments/assets/2a12f6da-4e3b-4f68-b75e-bff6b314537c" />
+<img src="https://github.com/user-attachments/assets/2a12f6da-4e3b-4f68-b75e-bff6b314537c"/>
 
 Como se puede observar en la imagen anterior, la distribución temporal de las épicas a lo largo de los tres sprints muestra una planificación coherente con el desarrollo incremental.  
 
