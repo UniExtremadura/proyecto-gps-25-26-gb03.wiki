@@ -361,3 +361,74 @@ y validará el flujo de integración continua en la próxima sesión.
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
 
 ---
+
+# Acta de Reunión 12 Noviembre
+
+**Fecha:** 12/11/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+---
+
+### **Asistentes**
+
+- Eugenia Andújar Sánchez  
+- Miguel Ángel Campón Iglesias  
+- José María Gordillo Gragera  
+- César Sánchez Montes  
+- Alberto Simón Fernández de la Mela  
+
+---
+
+### **Orden del Día**
+
+1. Seguimiento de tareas pendientes del acta anterior.  
+2. Revisión del progreso en la preparación del backend.  
+3. Avance del entorno de trabajo del frontend.  
+4. Revisión y actualización del tablero en Jira.  
+5. Planificación del siguiente sprint y próximos pasos.  
+
+---
+
+### **Desarrollo de la Reunión**
+
+#### **Seguimiento de tareas previas**
+El equipo repasó las tareas establecidas en la reunión anterior, confirmando los avances en las áreas de backend, frontend y gestión de Jira.  
+Se constató que las integraciones y commits siguen funcionando correctamente tras las últimas pruebas.
+
+#### **Backend**
+César informó de la preparación de nuevas ramas para el desarrollo del backend, centradas en la creación de endpoints adicionales y la organización de la estructura del proyecto.  
+Se acordó realizar una revisión de código compartida antes de finalizar el sprint.
+
+#### **Frontend**
+José María explicó los avances en la configuración del entorno de trabajo del frontend y la preparación de componentes base, permitiendo al equipo iniciar la implementación visual de las historias de usuario.
+
+#### **Jira y documentación**
+Alberto realizó ajustes adicionales en el tablero Jira, optimizando la asignación de tareas y la vinculación de commits.  
+Eugenia colaboró en la revisión de la documentación y en la actualización de los entregables de la asignatura ASEE.  
+Miguel Ángel se encargó de redactar y subir el acta de la sesión al repositorio del proyecto.
+
+#### **Planificación próxima**
+Se definió que, durante los próximos días, el equipo centrará sus esfuerzos en avanzar con las historias de usuario del Sprint 3 y verificar el correcto flujo de integración continua.
+
+---
+
+### **Acuerdos y Tareas Pendientes**
+
+| Tarea                                                          | Responsable      | Fecha límite   | Estado         |
+|----------------------------------------------------------------|------------------|----------------|----------------|
+| Continuar con los commits y desarrollo del backend             | César            | 14/11/2025     | En progreso    |
+| Avanzar con el entorno del frontend y primeros componentes     | José María       | 14/11/2025     | En progreso    |
+| Revisión del tablero Jira y documentación técnica              | Alberto          | 14/11/2025     | En progreso    |
+| Redacción y subida del acta de trabajo                         | Miguel Ángel     | 12/11/2025     | Completada     |
+| Revisión y avance de tareas de ASEE                            | Eugenia          | 14/11/2025     | En progreso    |
+
+---
+
+### **Próxima Reunión**
+
+**Fecha:** 19/11/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
