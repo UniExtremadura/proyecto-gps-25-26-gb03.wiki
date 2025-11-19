@@ -62,12 +62,11 @@ Esta estrategia resulta especialmente útil en las historias de usuario compleja
 ### Codificación y Nomenclatura
 Se ha implementado un sistema de codificación consistente y descriptivo para todas las tareas del proyecto:  
 
-- **Épicas:** prefijo `EP` seguido de un número correlativo (EP-01, EP-02, etc.).  
-- **Historias de Usuario:** prefijo `HU` seguido de un número correlativo (HU-01, HU-02, etc.).  
-- **Requisitos No Funcionales:** prefijo `RNF` seguido de un número correlativo (RNF-01, RNF-02, etc.).  
-- **Tareas de QA / Calidad:** prefijo `QA` seguido de un número correlativo (QA-01, QA-02, etc.).  
-- **Tareas de Gestión:** prefijo `MGT` seguido de un número correlativo (MGT-01, MGT-02, etc.).  
-- **Tareas individuales de desarrollo:** prefijos descriptivos como "Microservicio de...", "Integración y...", "Documentación...".  
+- **Épicas:** prefijo `EP` seguido de un número correlativo (EP-01, EP-02, etc.).
+- **Historias de Usuario:** prefijo `HU` seguido de un número correlativo (HU-01, HU-02, etc.).
+- **Tareas de QA / Calidad:** prefijo `QA` seguido de un número correlativo (QA-01, QA-02, etc.).
+- **Tareas de Gestión:** prefijo `MGT` seguido de un número correlativo (MGT-01, MGT-02, etc.).
+- **Tareas individuales de desarrollo:** prefijos descriptivos como "Microservicio de...", "Integración y...", "Documentación...".
 
 Esta convención permite ordenar tareas lógicamente en listas, facilita la identificación rápida de la fase del proyecto y simplifica búsquedas y filtros en JIRA. Mantener consistencia ayuda al equipo a comprender rápidamente la naturaleza y contexto de cada tarea.
 
