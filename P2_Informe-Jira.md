@@ -64,7 +64,6 @@ Se ha implementado un sistema de codificación consistente y descriptivo para to
 
 - **Épicas:** prefijo `EP` seguido de un número correlativo (EP-01, EP-02, etc.).
 - **Historias de Usuario:** prefijo `HU` seguido de un número correlativo (HU-01, HU-02, etc.).
-- **Tareas de QA / Calidad:** prefijo `QA` seguido de un número correlativo (QA-01, QA-02, etc.).
 - **Tareas de Gestión:** prefijo `MGT` seguido de un número correlativo (MGT-01, MGT-02, etc.).
 - **Tareas individuales de desarrollo:** prefijos descriptivos como "Microservicio de...", "Integración y...", "Documentación...".
 
