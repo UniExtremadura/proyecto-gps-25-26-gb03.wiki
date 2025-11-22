@@ -432,3 +432,81 @@ Se definió que, durante los próximos días, el equipo centrará sus esfuerzos 
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
 
+---
+
+# Acta de Reunión 19 Noviembre
+
+**Fecha:** 19/11/2025  
+**Hora de inicio:** 15:30  
+**Hora de finalización:** 17:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
+
+---
+
+### **Asistentes**
+
+- Eugenia Andújar Sánchez  
+- Miguel Ángel Campón Iglesias  
+- José María Gordillo Gragera  
+- César Sánchez Montes  
+- Alberto Simón Fernández de la Mela  
+
+---
+
+### **Orden del Día**
+
+1. Seguimiento del estado actual del Sprint 3.
+2. Revisión del avance en el backend: microservicio de Contenidos y Recomendaciones.
+3. Revisión del avance en el frontend.  
+4. Sincronización del tablero de Jira y revisión de historias de usuario.
+5. Planificación para el cierre del Sprint y distribución de próximas tareas. 
+
+---
+
+### **Desarrollo de la Reunión**
+
+#### **Seguimiento de tareas previas**
+Se constató que varias tareas del frontend y backend han sido finalizadas correctamente (HU 22, 23, 24, 26 y 29), mientras que otras continúan en progreso debido a su mayor complejidad.
+
+#### **Backend**
+Eugenia finalizó la HU 26 – Microservicio de Recomendaciones completo, confirmando el correcto funcionamiento de los endpoints principales.
+César revisó el estado del backend de Contenidos y comentó la necesidad de completar los bloques restantes asociados a favoritos, comentarios y estadísticas.
+Se revisó también el avance de la HU 27, todavía en progreso, debido a la complejidad de integrar comentarios y favoritos en el backend.
+
+#### **Frontend**
+José María expuso la finalización de las HU 22 y 24, destacando la inclusión de páginas estáticas y la implementación del sistema de comentarios/valoraciones que aún está en desarrollo.
+Miguel Ángel comentó su avance en la HU 25 y HU 28, todavía en progreso, y la finalización de la HU 23 – Sistema de Favoritos Completo.
+Se verificó que el frontend ya está preparado para recibir datos del backend.
+
+#### **Jira y documentación**
+Alberto actualizó el tablero de Jira reorganizando historias y subtareas según el estado actual del Sprint.
+Eugenia revisó la documentación para verificar coherencia con las HU desarrolladas.
+Miguel Ángel se encargó de redactar y subir el acta de la sesión al repositorio del proyecto.
+
+#### **Planificación próxima**
+Se acordó priorizar durante los próximos días:
+- Completar HU 27, HU 28 y HU 30 (las de mayor volumen pendiente).
+- Revisar y finalizar la integración entre backend y frontend.
+- Preparar el entorno para el cierre del Sprint y la demostración interna.
+
+---
+
+### **Acuerdos y Tareas Pendientes**
+
+| Tarea                                                         | Responsable    | Fecha límite | Estado      |
+| ------------------------------------------------------------- | -------------- | ------------ | ----------- |
+| Completar HU 30 – Mejoras UI/UX y Testing Final               | César          | 22/11/2025   | En progreso |
+| Finalizar HU 28 – Sistema de Recomendaciones                  | Miguel Ángel   | 22/11/2025   | En progreso |
+| Finalizar HU 27 – Sistema de Favoritos y Comentarios          | Alberto        | 22/11/2025   | En progreso |
+| Verificar integración backend–frontend con tareas completadas | José María     | 22/11/2025   | En progreso |
+| Revisión de documentación y coherencia con el Sprint          | Eugenia        | 22/11/2025   | En progreso |
+| Actualizar tablero Jira y registrar smart commits             | Todo el equipo | 19/11/2025   | En progreso |
+
+
+---
+
+### **Próxima Reunión**
+
+**Fecha:** 26/11/2025  
+**Hora:** 15:30  
+**Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
