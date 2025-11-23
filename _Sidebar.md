@@ -20,7 +20,7 @@
 
 ### 🔧 P3 - Git e Integración Continua
 - [Introducción y Objetivos](./P3_Introducción-y-Objetivos)
-- [Planificación y Desarrollo por sprints](./P3_Planificación-y-Desarrollo-por-Sprints)
+- [Planificación y Desarrollo por Sprints](./P3_Planificación-y-Desarrollo-por-Sprints)
 - [Integración con Jira](./P3_Integración-con-Jira)
 - [Uso de Git y Gitflow](./P3_Uso-de-Git-y-Gitflow)
 - [Problemas Encontrados](./P3_Problemas-Encontrados)
