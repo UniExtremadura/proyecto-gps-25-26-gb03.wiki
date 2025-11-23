@@ -65,5 +65,8 @@ Al finalizar los tres sprints, la rama <i>develop</i> fue preparada para su futu
 </p>
 
 <p align="justify">
-Los gráficos detallados del árbol de commits y del flujo de merges, generados a partir del historial del repositorio, se incluyen en el <b>Anexo 2</b>, donde se muestra de manera visual la estructura de ramas y las integraciones realizadas.
+Los gráficos detallados del árbol de commits y del flujo de merges, generados a partir del historial del repositorio, se incluyen en el 
+<a href="https://github.com/UniExtremadura/proyecto-gps-25-26-gb03/wiki/P3_Anexos#anexo-b--visualizacion-de-repositorios-en-github">
+<b>Anexo B</b>
+</a>, donde se muestra de manera visual la estructura de ramas y las integraciones realizadas.
 </p>
