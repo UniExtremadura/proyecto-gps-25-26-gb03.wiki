@@ -287,6 +287,8 @@ El equipo se comprometió a mantener la trazabilidad completa entre JIRA, GitHub
 **Hora:** 15:30  
 **Lugar / Plataforma:** Pabellón de Informática - Sala Novell [Presencial]
 
+---
+
 # Acta de Reunión 5 Noviembre
 
 **Fecha:** 05/11/2025  
