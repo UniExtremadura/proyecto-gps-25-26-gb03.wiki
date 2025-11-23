@@ -2,14 +2,14 @@ La gestión del proyecto se ha llevado a cabo mediante Jira, herramienta que ha 
 
 ---
 
-## 5.1. Configuración del enlace con GitHub
+## Configuración del enlace con GitHub
 Para establecer la conexión entre Jira y GitHub se configuró la integración nativa proporcionada por Atlassian, que permite asociar automáticamente commits, ramas y pull requests con las incidencias correspondientes en Jira. Esta configuración se realizó al inicio del proyecto y se mantuvo activa durante los tres sprints.
 
 La integración permitió visualizar directamente en cada historia de usuario los commits asociados, las ramas creadas y el estado de las integraciones realizadas, facilitando la revisión del trabajo por parte del Scrum Master y el resto del equipo. 
 
 ---
 
-## 5.2. Uso de Smart Commits
+## Uso de Smart Commits
 Los Smart Commits fueron el mecanismo principal utilizado para vincular los cambios en el código con las tareas planificadas en Jira. Para asegurar una trazabilidad clara entre el desarrollo y el backlog, se estableció como norma que cada commit incluyera el identificador de la historia de usuario correspondiente, junto con una descripción concisa del trabajo realizado. Esto permitió mantener una relación directa entre cada modificación y la tarea asociada, facilitando el seguimiento del avance del proyecto.
 
 Además de esta convención básica, se emplearon comandos específicos de Jira que permitieron automatizar diversas acciones dentro del flujo de trabajo. Estos comandos se utilizaron para actualizar estados, añadir comentarios y registrar el tiempo invertido. Los más utilizados fueron:
@@ -25,7 +25,7 @@ A continuación se muestra un ejemplo de Smart Commit para la **HU-23**:
 
 ---
 
-## 5.3. Informes y métricas
+## Informes y métricas
 Jira se empleó para generar diversos informes que permitieron monitorizar el avance del proyecto y analizar la distribución del esfuerzo entre los miembros del equipo. Los principales informes generados fueron:
 
 * **Gráficos de trabajo hecho:** muestran la cantidad de tareas completadas en cada iteración, permitiendo evaluar el rendimiento del equipo.
