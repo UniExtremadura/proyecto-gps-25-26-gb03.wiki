@@ -1,5 +1,5 @@
 <p align="justify">
-La gestión del código fuente se ha llevado a cabo mediante <b>Git</b>, utilizando <b>GitHub</b> como plataforma de alojamiento y colaboración. Para estructurar el trabajo se adoptó el modelo <b>GitFlow</b>, que permite organizar el desarrollo en ramas especializadas y facilita la integración continua del código generado por los distintos miembros del equipo.
+La gestión del código fuente se ha llevado a cabo mediante <b>Git</b>, utilizando <b>GitHub</b> como plataforma de alojamiento y colaboración. Para estructurar el trabajo se adoptó el modelo <b>Gitflow</b>, que permite organizar el desarrollo en ramas especializadas y facilita la integración continua del código generado por los distintos miembros del equipo.
 </p>
 
 <hr>
