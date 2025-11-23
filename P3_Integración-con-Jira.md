@@ -40,7 +40,11 @@ El uso de estos comandos garantizó que la información operativa quedara reflej
 A continuación se muestra un ejemplo de Smart Commit para la <b>HU-23</b>:
 </p>
 
-<img width="722" height="153" alt="Smart Commit HU-23" src="https://github.com/user-attachments/assets/679d07fc-a4fc-4f28-ac02-27939bbe3044" />
+```text
+SCRUM-307 #comment HU 23 - Sistema de Favoritos Completo completada #time 4h #done
+SCRUM-318 #comment HU 23.1 - Modelo y endpoints CRUD favoritos completada #time 2h #done
+SCRUM-319 #comment HU 23.2 - Verificación de favoritos completada #time 2h #done
+```
 
 <hr>
 
