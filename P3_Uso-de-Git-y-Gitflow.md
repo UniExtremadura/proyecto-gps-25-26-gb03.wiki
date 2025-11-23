@@ -1,10 +1,8 @@
-## 6. Gestión del Código Fuente
-
 La gestión del código fuente se ha llevado a cabo mediante **Git**, utilizando **GitHub** como plataforma de alojamiento y colaboración. Para estructurar el trabajo se adoptó el modelo **GitFlow**, que permite organizar el desarrollo en ramas especializadas y facilita la integración continua del código generado por los distintos miembros del equipo.
 
 ---
 
-### 6.1. Estructura de ramas utilizada
+### Estructura de ramas utilizada
 
 Los repositorios se organizaron siguiendo la estructura estándar de **GitFlow**, con las siguientes ramas principales:
 
@@ -14,7 +12,7 @@ Los repositorios se organizaron siguiendo la estructura estándar de **GitFlow**
 
 ---
 
-### 6.2. Creación de ramas por historia de usuario
+### Creación de ramas por historia de usuario
 
 Cada historia de usuario planificada en Jira fue desarrollada en una rama específica siguiendo la convención de nomenclatura SCRUM-XXX-descripcion. Esta estrategia permitió:
 
@@ -24,7 +22,7 @@ Cada historia de usuario planificada en Jira fue desarrollada en una rama espec�
 
 ---
 
-### 6.3. Commits vinculados a Jira
+### Commits vinculados a Jira
 
 Todos los commits realizados siguieron la convención de incluir el **identificador de la historia de usuario**, junto con un mensaje descriptivo del cambio realizado.
 
@@ -34,7 +32,7 @@ Se mantuvo la norma de realizar **un commit por tarea o subtarea**, garantizando
 
 ---
 
-### 6.4. Árbol de commits y merges
+### Árbol de commits y merges
 
 Una vez finalizadas y verificadas, las ramas de funcionalidad fueron integradas en la rama **develop** mediante *merge* utilizando la opción **non fast-forward**(--no-ff). Esta práctica permitió:
 
