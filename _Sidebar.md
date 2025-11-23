@@ -19,11 +19,11 @@
 - [Informe de Jira](./P2_Informe-Jira)
 
 ### 🔧 P3 - Git e Integración Continua
-- [Introducción y objetivos](./P3_Introducción-y-Objetivos)
-- [Planificación y desarrollo por sprints](./P3_Planificación-y-desarrollo-por-sprints)
+- [Introducción y Objetivos](./P3_Introducción-y-Objetivos)
+- [Planificación y Desarrollo por sprints](./P3_Planificación-y-Desarrollo-por-Sprints)
 - [Integración con Jira](./P3_Integración-con-Jira)
 - [Uso de Git y Gitflow](./P3_Uso-de-Git-y-Gitflow)
-- [Problemas encontrados](./P3_Problemas-encontrados)
+- [Problemas Encontrados](./P3_Problemas-Encontrados)
 - [Anexos](./P3_Anexos)
 
 ### 📝 Actas de reunión
