@@ -1,4 +1,3 @@
-# 5. Integración con Jira
 La gestión del proyecto se ha llevado a cabo mediante Jira, herramienta que ha permitido organizar el trabajo en sprints, realizar el seguimiento del progreso y vincular las tareas con los cambios realizados en el repositorio de GitHub.
 
 ---
