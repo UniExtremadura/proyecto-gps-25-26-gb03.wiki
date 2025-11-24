@@ -1,4 +1,4 @@
-<img width="1500" height="360" alt="banner jira" src="https://github.com/user-attachments/assets/2ba37242-2132-4aee-8581-5dcbe650b3a8" />
+<img width="1500" height="360" alt="InformeDeJira" src="https://github.com/user-attachments/assets/be3b11a2-89b8-49d8-b5a3-25315a82324a" />
 
 <br>
 <br>
