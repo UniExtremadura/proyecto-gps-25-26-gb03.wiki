@@ -1,4 +1,6 @@
+<img width="1500" height="360" alt="IntegracionConJira" src="https://github.com/user-attachments/assets/42fa55e0-1f7a-4c06-9df7-f8b80e8b4b18" />
 <p align="justify">
+
 La gestión del proyecto se ha llevado a cabo mediante <b>Jira</b>, herramienta que ha permitido organizar el trabajo en sprints, realizar el seguimiento del progreso y vincular las tareas con los cambios realizados en el repositorio de GitHub.
 </p>
 
