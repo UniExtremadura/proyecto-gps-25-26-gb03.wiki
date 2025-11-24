@@ -1,3 +1,5 @@
+<img width="1500" height="360" alt="UsodeGityGitflow" src="https://github.com/user-attachments/assets/4587f596-fdcc-4dc0-a7bc-c549c48e8049" />
+
 <p align="justify">
 La gestión del código fuente se ha llevado a cabo mediante <b>Git</b>, utilizando <b>GitHub</b> como plataforma de alojamiento y colaboración. Para estructurar el trabajo se adoptó el modelo <b>Gitflow</b>, que permite organizar el desarrollo en ramas especializadas y facilita la integración continua del código generado por los distintos miembros del equipo.
 </p>
