@@ -1,3 +1,4 @@
+<img width="1500" height="360" alt="IntroduccionyObjetivos" src="https://github.com/user-attachments/assets/37a9c62e-ad7f-47b6-abd3-9f54873e230f" />
 ## Introducción
 
 <p align="justify">
