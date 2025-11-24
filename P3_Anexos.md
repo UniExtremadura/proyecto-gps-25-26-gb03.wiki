@@ -1,3 +1,5 @@
+<img width="1500" height="360" alt="Anexos" src="https://github.com/user-attachments/assets/31fba94a-250c-4416-8769-00e9aaea9750" />
+
 ## Anexo A – Informes y métricas en Jira
 
 ### Gráficas de trabajo hecho
