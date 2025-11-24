@@ -1,3 +1,5 @@
+<img alt="PlanificacionYDesarrollo" src="https://github.com/user-attachments/assets/3add4a29-b454-4645-837f-1db20f1583ed" />
+
 <p align="justify">
 La planificación del proyecto se estructuró en tres sprints, siguiendo el modelo ágil establecido y validado mediante la herramienta ProjectLibre. Esta planificación permitió estimar la capacidad del equipo y confirmar la viabilidad del reparto de horas propuesto para cada iteración.
 </p>
