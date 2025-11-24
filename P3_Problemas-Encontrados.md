@@ -1,3 +1,5 @@
+<img alt="ProblemasEncontrados" src="https://github.com/user-attachments/assets/22763048-b6b5-46e0-8741-1d66816d1da1" />
+
 <p align="justify">
 Durante el desarrollo se identificaron diversas dificultades que afectaron tanto a la planificación como al progreso adecuado del trabajo:
 </p>
