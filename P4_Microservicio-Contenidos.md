@@ -1,5 +1,4 @@
 # Informe de Mejoras de Mantenibilidad y Calidad del microservicio Contenidos 
-<img alt="SonarCloud" src="" />
 
 <br>
 <br>
