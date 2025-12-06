@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Documentación de Correcciones SonarCloud</h1>
-<h2>Resumen</h2>
 <p>Este documento detalla las correcciones realizadas para resolver 2 incidencias reportadas por SonarCloud en el proyecto, relacionadas con mejores prácticas de TypeScript y accesibilidad web.</p>
 <hr>
 <h2>1. Preferir <code>Number.isNaN</code> sobre <code>isNaN</code></h2>
