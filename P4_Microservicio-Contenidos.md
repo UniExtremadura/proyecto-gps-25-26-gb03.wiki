@@ -1,5 +1,4 @@
-# Informe de Mejoras de Mantenibilidad y Calidad del microservicio Contenidos 
-
+<img width="1083" height="260" alt="Microservicio Usuarios SonarCloud" src="![IMG-20251207-WA0002](https://github.com/user-attachments/assets/87192e1f-901f-43b8-b0f6-24b9c9cbada0)" />
 <br>
 <br>
 
