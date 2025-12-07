@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Documentación de Correcciones SonarCloud</h1>
+
+![Imagen de WhatsApp 2025-12-07 a las 18 22 35_89dd6162](https://github.com/user-attachments/assets/0df45594-41b8-4930-847d-f74a6162fe03)
+
 <p>Este documento detalla las correcciones realizadas para resolver 2 incidencias reportadas por SonarCloud en el proyecto, relacionadas con mejores prácticas de TypeScript y accesibilidad web.</p>
 <hr>
 <h2>1. Preferir <code>Number.isNaN</code> sobre <code>isNaN</code></h2>
