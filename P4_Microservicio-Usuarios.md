@@ -1,3 +1,6 @@
+<img width="1500" height="360" alt="Microservicio Usuarios SonarCloud" src="https://github.com/user-attachments/assets/244ca53d-80af-42b5-9faf-8dc57a14bd12" />
+
+
 ## 🛠️ Preparación del entorno
 
 <p style="text-align: justify;">
