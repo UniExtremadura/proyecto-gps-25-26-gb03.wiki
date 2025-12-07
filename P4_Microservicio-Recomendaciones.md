@@ -44,14 +44,14 @@ su mantenibilidad, superando ampliamente los requisitos establecidos en la prác
 <br></br>
 
 <div align="center">
-<img width="950" height="902" alt="imagen" src="https://github.com/user-attachments/assets/02ee26cf-aa9c-4433-8adb-7ab6a3f6da52" />
+<img width="676" height="619" alt="Gráfico de evolución de issues en SonarCloud" src="https://github.com/user-attachments/assets/8cfcb482-3408-4027-9947-be2d43ed6872" />
 
 </div>
 
 <br></br>
 
 <div align="center">
-  <img width="1291" height="885" alt="Listado de incidencias resueltas" src="https://github.com/user-attachments/assets/726a8698-a2fd-4ec3-8848-22505c5399a6" />
+  <img width="950" height="902" alt="Listado de commits aplicados para resolver las incidencias detectadas en el microservicio Recomendaciones" src="https://github.com/user-attachments/assets/02ee26cf-aa9c-4433-8adb-7ab6a3f6da52" />
 </div>
 
 <br></br>
