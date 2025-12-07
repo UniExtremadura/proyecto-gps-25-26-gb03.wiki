@@ -32,7 +32,9 @@ Se simplificaron sentencias `if-then-else` por un único `return` en métodos co
 ### 8. Añadidos tests unitarios para nuevas líneas
 Se implementaron tests unitarios para los mappers (`AlbumMapperTest` y `CancionMapperTest`) asegurando la cobertura de las líneas nuevas y el cumplimiento de los quality gates de SonarCloud.
 
-## Links de Sonar y Github
+---
+
+## Links de SonarCloud y GitHub
 - https://sonarcloud.io/project/overview?id=eandujars_ondra-gps-25-26-gb03-contenidos2
 
 - https://github.com/eandujars/ondra-gps-25-26-gb03-contenidos.git
