@@ -44,7 +44,8 @@ su mantenibilidad, superando ampliamente los requisitos establecidos en la prác
 <br></br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/9128a873-2f65-4f59-972e-a91bcda9d650" 
+
+  <img src="https://github.com/user-attachments/assets/d79666fe-f48d-4ee5-820f-431167602e1d" 
        alt="Commits aplicados"
        style="max-width: 100%; height: auto;" />
 </div>
