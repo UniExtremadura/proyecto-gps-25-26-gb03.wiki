@@ -151,6 +151,8 @@ Reducir complejidad innecesaria y mejorar la eficiencia del código.
 Una vez implementados los cambios descritos, se ejecutó automáticamente un nuevo análisis de SonarCloud mediante GitHub Actions.
 </p>
 
+---
+
 ### 🎯 Estado Final del Quality Gate: ✅ **PASSED**
 
 <div align="center">
