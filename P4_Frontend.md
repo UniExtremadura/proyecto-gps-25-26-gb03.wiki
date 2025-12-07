@@ -4,7 +4,7 @@
 
 ![Imagen de WhatsApp 2025-12-07 a las 18 22 35_89dd6162](https://github.com/user-attachments/assets/0df45594-41b8-4930-847d-f74a6162fe03)
 
-<p>Este documento detalla las correcciones realizadas para resolver 2 incidencias reportadas por SonarCloud en el proyecto, relacionadas con mejores prácticas de TypeScript y accesibilidad web.</p>
+<p>Este documento detalla las correcciones realizadas para resolver 4 incidencias (1,2 --> Proyecto 1,; 3,4 --> Proyecto 2) reportadas por SonarCloud en el proyecto, relacionadas con mejores prácticas de TypeScript y accesibilidad web.</p>
 <hr>
 <h2>1. Preferir <code>Number.isNaN</code> sobre <code>isNaN</code></h2>
 <h3>📋 Información de la Incidencia</h3>
@@ -192,5 +192,40 @@ Selector duplicado | configurar-preferencias.component.scss | Consolidar .genero
 <hr>
 <p><strong>Fecha:</strong> Diciembre 2025<br>
 <strong>Proyecto:</strong> OndraSounds: Frontend</p></body></html><!--EndFragment-->
-</body>
-</html>
+<hr>
+<h3> 🔗 URLs requeridas para la entrega </h3>
+<div align="center">
+<br>
+<table>
+<thead>
+<tr>
+<th align="center">📌 Recurso</th>
+<th align="center">🌐 URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><strong>GitHub Fork 1</strong></td>
+<td align="center"><a href=""></a></td>
+</tr>
+<tr>
+<td align="center"><strong>SonarCloud 1</strong></td>
+<td align="center"><a href=""></a></td>
+</tr>
+<tr>
+<td align="center"><strong>GitHub Fork 2</strong></td>
+<td align="center"><a href="https://github.com/asimon02/ondra-gps-25-26-gb03-frontend.git">https://github.com/asimon02/ondra-gps-25-26-gb03-frontend.git</a></td>
+</tr>
+<tr>
+<td align="center"><strong>SonarCloud 2</strong></td>
+<td align="center"><a href="https://sonarcloud.io/project/overview?id=asimon02_ondra-gps-25-26-gb03-frontend">https://sonarcloud.io/project/overview?id=asimon02_ondra-gps-25-26-gb03-frontend</a></td>
+</tr>
+</tbody>
+</table>
+<br>
+</div>
+<blockquote>
+<p style="text-align: justify;">
+💡 Existen 4 URL debeido a que esta sección ha sido desarrollada por dos estudiantes, por lo que hay dos proyectos SonarCloud y dos proyecto GitHub Fork
+</p>
+</blockquote>
