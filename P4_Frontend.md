@@ -206,11 +206,11 @@ Selector duplicado | configurar-preferencias.component.scss | Consolidar .genero
 <tbody>
 <tr>
 <td align="center"><strong>GitHub Fork 1</strong></td>
-<td align="center"><a href="https://github.com/JoseMarii14/ondra-gps-25-26-gb03-frontend.git"></a></td>
+<td align="center"><a href="https://github.com/JoseMarii14/ondra-gps-25-26-gb03-frontend.git">https://github.com/JoseMarii14/ondra-gps-25-26-gb03-frontend.git</a></td>
 </tr>
 <tr>
 <td align="center"><strong>SonarCloud 1</strong></td>
-<td align="center"><a href="https://sonarcloud.io/project/overview?id=JoseMarii14_ondra-gps-25-26-gb03-frontend"></a></td>
+<td align="center"><a href="https://sonarcloud.io/project/overview?id=JoseMarii14_ondra-gps-25-26-gb03-frontend">https://sonarcloud.io/project/overview?id=JoseMarii14_ondra-gps-25-26-gb03-frontend</a></td>
 </tr>
 <tr>
 <td align="center"><strong>GitHub Fork 2</strong></td>
