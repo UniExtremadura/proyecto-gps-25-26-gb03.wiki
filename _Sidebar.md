@@ -30,6 +30,7 @@
 - [Frontend](./P4_Frontend)
 - [Microservicio Contenidos](./P4_Microservicio-Contenidos)
 - [Microservicio Usuarios](./P4_Microservicio-Usuarios)
+- [Microservicio Recomendaciones](./P4_Microservicio-Recomendaciones)
 
 ### 📝 Actas de reunión
 - [Actas de reunión](./Actas-de-Reunión)
